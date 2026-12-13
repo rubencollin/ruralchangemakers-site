@@ -11,4 +11,4 @@
   Access-Control-Allow-Origin: *
 
 /img/*
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=3600

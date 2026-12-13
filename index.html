@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en" data-look="c">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changemakers for Resilient Communities: a course for rural educators | RAP</title>
+<link rel="canonical" href="https://www.ruralchangemakers.eu/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#F7F5EE">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.ruralchangemakers.eu/">
+<meta property="og:title" content="Changemakers for Resilient Communities: a course for rural educators | RAP">
+<meta property="og:description" content="A course for educators who help people learn in rural Europe, drawing on folk high schools, agroecology and bioregional weaving. From spring 2027.">
+<meta property="og:image" content="https://www.ruralchangemakers.eu/img/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex,nofollow">
+
+<meta name="description" content="A course for educators who help people learn in rural Europe, drawing on folk high schools, agroecology and bioregional weaving. From spring 2027.">
+<link rel="preload" href="fonts/alegreya.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/golos-text.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Alegreya';src:url(fonts/alegreya.woff2) format('woff2');font-weight:400 900;font-display:swap}
+@font-face{font-family:'Golos Text';src:url(fonts/golos-text.woff2) format('woff2');font-weight:400 900;font-display:swap}
+</style>
+<style>
+/* C "Field wheel": flat geometric scenes in the place's own colours: paper #faf6ee, ink #1c2430, field ochre #e8b53a, leaf #2e5e3f, river #3b6fb6, tomato #d9472b
+   VOICE everyday-to-occasion: a warm course invitation for rural educators, two looks to compare
+   IDEA A "Riverbank": a drawn walk along the Vistula; B "Seed packet": a printed packet of heirloom tomato seeds
+   PICTURE A: line-drawn river scene with farm, field rows and cranes; B: halftone tomato and seed collage on a colour field
+   COLOUR A: white, river ink #142a4a, field yellow #f4c430, line blue #2a5bd7 / B: tomato #e5482a field, leaf #17402c, paper #fff8ee
+   TYPE A: Literata + Golos Text / B: Unbounded + Onest (all with Cyrillic for BG and UA)
+   LAYOUT picture band full width with title in its quiet corner; sections as full-width bands; phone stacks title, picture, text */
+:root{color-scheme:light dark}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-look=a]{--bg:light-dark(#ffffff,#0e1a2c);--ink:light-dark(#142a4a,#eef2f8);--soft:light-dark(#4a5a73,#b4c0d2);--acc:#f4c430;--line:light-dark(#2a5bd7,#7ea2ff);--band:light-dark(#f3f6fb,#13233b);--card:light-dark(#ffffff,#16273f);--on-acc:#142a4a;--disp:'Literata',Georgia,serif;--text:'Golos Text',system-ui,sans-serif;--rad:4px}
+:root[data-look=b]{--bg:light-dark(#fff8ee,#1b120d);--ink:light-dark(#17402c,#fbeee0);--soft:light-dark(#4d5f52,#d6c3b0);--acc:#e5482a;--line:light-dark(#17402c,#9fd2b1);--band:light-dark(#ffe9d6,#2a1a12);--card:light-dark(#ffffff,#2f2017);--on-acc:#ffffff;--disp:'Unbounded',system-ui,sans-serif;--text:'Onest',system-ui,sans-serif;--rad:18px}
+:root[data-look=c]{--bg:light-dark(#faf6ee,#141a22);--ink:light-dark(#1c2430,#f3ede2);--soft:light-dark(#4e5663,#c2bbb0);--acc:#c23b21;--line:light-dark(#3b6fb6,#8fb5ea);--band:light-dark(#f2eadb,#1c2430);--card:light-dark(#ffffff,#222c39);--on-acc:#ffffff;--disp:'Alegreya',Georgia,serif;--text:'Golos Text',system-ui,sans-serif;--rad:10px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--text);overflow-x:clip}
+h1,h2,h3{font-family:var(--disp);line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,42px)}
+:root[data-look=b] h2{font-size:clamp(24px,3.4vw,36px)}
+p{margin:0 0 .8em;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+img,svg{max-width:100%}
+.ph{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--ink) 9%,transparent) 0 10px,transparent 10px 20px);display:flex;align-items:center;justify-content:center;color:var(--soft);font-size:13px;text-align:center;padding:12px}
+.note{font-size:13px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border:0;border-radius:var(--rad);background:var(--acc);color:var(--on-acc);font:600 16px var(--text);cursor:pointer;text-decoration:none}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--line);outline-offset:2px}
+:root:not([data-look=a]) .only-a,:root:not([data-look=b]) .only-b,:root:not([data-look=c]) .only-c,:root[data-look=c] .not-c{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.draft{background:var(--ink);color:var(--bg);font-size:14px;padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent);padding:10px max(5vw,16px)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;justify-content:space-between}
+.mark{display:flex;align-items:center;gap:10px;font:700 17px var(--disp);text-decoration:none}
+.mark svg{width:34px;height:34px}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
+nav a{text-decoration:none;padding:6px 0}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:3px}
+.lang{display:flex;gap:4px;font-size:13px}
+.lang span{padding:4px 8px;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);border-radius:var(--rad)}
+.lang span.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media(max-width:700px){.top{position:static}}
+</style>
+<div class="draft"><span data-i18n="draft"><b>Draft for the RAP team.</b> Not public. Bios and two logos are still to confirm.</span></div>
+<header class="top"><div class="wrap">
+<a class="mark" href="#top" aria-label="Changemakers for Resilient Communities"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="13" cy="15" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="21" cy="15" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="22" r="9" fill="none" stroke="var(--acc)" stroke-width="2.4"/></svg><span data-i18n="mark">Changemakers for Resilient Communities</span></a>
+<nav aria-label="Main"><a href="#top" data-i18n="nav_home">Home</a><a href="#course" data-i18n="nav_course">The course</a><a href="#project" data-i18n="nav_project">The project</a><a href="#contact" data-i18n="nav_contact">Contact</a></nav>
+<div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button><button type="button" data-lang="pl" lang="pl" aria-pressed="false">PL</button><button type="button" data-lang="bg" lang="bg" aria-pressed="false">BG</button><button type="button" data-lang="uk" lang="uk" aria-pressed="false">UA</button></div>
+</div></header>
+
+<style>
+.hero{position:relative;overflow:hidden;background:var(--band)}
+.hero .scene{display:block;width:100%;height:clamp(300px,42vw,520px)}
+.hero .copy{position:absolute;left:max(5vw,16px);top:clamp(24px,4vw,56px);max-width:min(560px,60%)}
+.hero h1{font-size:clamp(34px,5vw,58px);margin-bottom:14px}
+:root[data-look=b] .hero h1{font-size:clamp(28px,4.2vw,50px);color:#fff8ee}
+:root[data-look=b] .hero .copy p{color:#fff8ee}
+.hero .copy p{font-size:clamp(16px,1.6vw,19px)}
+.bubble{position:absolute;right:max(5vw,16px);bottom:clamp(18px,3vw,36px);display:inline-flex;gap:10px;align-items:center;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:10px 18px;font-weight:600;text-decoration:none;font-size:15px}
+.bubble b{background:var(--acc);color:var(--on-acc);border-radius:999px;padding:4px 12px}
+.proj{font-size:14px;color:var(--soft);padding:12px max(5vw,16px);border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+@media(max-width:700px){.hero .copy{position:static;max-width:none;padding:24px 16px 0}.hero .scene{height:260px}.bubble{position:static;margin:0 16px 20px}:root[data-look=b] .hero h1,:root[data-look=b] .hero .copy p{color:var(--ink)}}
+</style>
+<section class="hero" id="top">
+<div class="copy">
+<h1 data-i18n="hero_h1" class="long">Growing the knowledge, relationships and courage to shape more resilient rural futures.</h1>
+<p data-i18n="hero_sub">A learning journey for those who help people learn, connect and take action in rural communities.</p>
+<a class="bubble" href="#form-link-to-follow" title="Link to the registration form follows"><span data-i18n="bubble">For educators · from spring 2027</span> <b data-i18n="register">Register your interest</b></a>
+</div>
+<img class="hero-img only-c" src="img/hero.png" width="2480" height="1754" data-i18n-alt="hero_alt" alt="A flat illustration of a river valley under a large ochre sun: a farmhouse with a lit window on a green hill, rows of trees, a blue river and a long line of birds in flight.">
+<svg class="scene only-a" viewBox="0 0 1200 520" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="A line drawing of a river bend with a farmhouse, field rows and cranes flying overhead">
+<defs><pattern id="rows" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)"><path d="M0 9h18" stroke="#e0ad1c" stroke-width="3"/></pattern></defs>
+<path d="M0 360 C200 330 360 350 560 335 S900 300 1200 320 V520 H0Z" style="fill:light-dark(#fbe7a6,#3b3416)"/>
+<path d="M560 520 C640 450 760 430 820 380 S1000 330 1200 340 V520Z" fill="url(#rows)" opacity=".9"/>
+<path d="M0 420 C220 400 380 470 560 455 S880 390 1200 410 V445 C880 430 700 500 540 495 S200 440 0 460Z" style="fill:light-dark(#cfe0fb,#1d3b6b)"/>
+<path d="M-20 440 C200 420 380 485 560 476 S880 410 1220 425" fill="none" stroke="var(--line)" stroke-width="3" stroke-linecap="round" stroke-dasharray="1400" stroke-dashoffset="1400" class="draw"/>
+<g transform="translate(880 250)" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"><path d="M0 90 V40 L60 0 L120 40 V90Z" fill="var(--bg)"/><path d="M-10 46 L60 -6 L130 46"/><rect x="48" y="52" width="24" height="38"/><rect x="18" y="50" width="18" height="16"/><rect x="86" y="50" width="18" height="16"/></g>
+<g fill="none" stroke="var(--ink)" stroke-width="2.6" stroke-linecap="round"><path d="M640 120 q14 -10 28 0 q14 -10 28 0"/><path d="M700 92 q11 -8 22 0 q11 -8 22 0"/><path d="M748 140 q12 -9 24 0 q12 -9 24 0"/></g>
+<circle cx="1080" cy="110" r="38" fill="var(--acc)"/>
+</svg>
+<svg class="scene only-b" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A printed collage of a large halftone tomato, leaves and seeds on a red field">
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="3.4" fill="#b8301a"/></pattern><radialGradient id="tg" cx=".35" cy=".35"><stop offset="0" stop-color="#ff8a5c"/><stop offset="1" stop-color="#c7361c"/></radialGradient></defs>
+<rect width="1200" height="520" fill="#e5482a"/>
+<circle cx="900" cy="330" r="230" fill="url(#tg)"/>
+<circle cx="900" cy="330" r="230" fill="url(#dots)" opacity=".55"/>
+<path d="M880 110 c-40 -30 -90 -20 -120 10 c50 0 80 20 100 40 c-30 30 -40 70 -30 100 c30 -40 50 -60 70 -70 c30 30 70 40 110 30 c-30 -30 -50 -60 -60 -80 c40 -10 70 -40 80 -80 c-40 10 -80 30 -100 60z" fill="#17402c"/>
+<g fill="#fff8ee"><ellipse cx="560" cy="440" rx="16" ry="10" transform="rotate(-20 560 440)"/><ellipse cx="610" cy="470" rx="16" ry="10" transform="rotate(25 610 470)"/><ellipse cx="520" cy="485" rx="16" ry="10" transform="rotate(5 520 485)"/><ellipse cx="660" cy="430" rx="16" ry="10" transform="rotate(-40 660 430)"/></g>
+<path d="M420 520 C520 470 560 400 680 390 S820 470 1000 480 S1150 440 1220 430" fill="none" stroke="#fff8ee" stroke-width="4" stroke-linecap="round" stroke-dasharray="1500" stroke-dashoffset="1500" class="draw"/>
+</svg>
+</section>
+<div class="proj" data-i18n="proj">An Erasmus+ Cooperation Partnership of six organisations in Poland, Bulgaria, Norway, Denmark, Italy and the Netherlands, 2026 to 2029</div>
+
+<style>
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);padding:0;align-items:center}
+.why-img{position:relative;margin:0;aspect-ratio:4/3;align-self:start}
+.why-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.why-img h2{position:absolute;left:0;top:clamp(36px,5vw,72px);margin:0;background:var(--bg);color:var(--ink);padding:14px clamp(22px,3vw,40px) 16px max(5vw,16px)}
+.why-img figcaption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:10px max(5vw,16px);background:rgba(28,36,48,.72);color:#faf6ee;font-size:13px}
+.why-text{padding:clamp(40px,6vw,96px) max(5vw,16px) clamp(40px,6vw,96px) clamp(28px,4vw,64px);max-width:680px;align-self:center}
+.why .lede{font-family:var(--disp);font-size:clamp(20px,2.2vw,26px);line-height:1.3;margin-top:0}
+.photo{display:block;width:100%;height:auto;object-fit:cover;border-radius:0}
+@media(max-width:760px){.why{grid-template-columns:1fr}.why-img{aspect-ratio:4/3}.why-text{padding:32px max(5vw,16px) 40px}}
+</style>
+<section class="band why" id="why">
+<figure class="why-img"><img src="img/grzybow.jpg" data-i18n-alt="grz_alt" alt="The entrance of the Ecological Folk High School in Grzybów, with a welcome map and guests arriving." width="1400" height="1051"><h2 data-i18n="intro_h">Where can we find hope in times of change?</h2><figcaption data-i18n="grz_cap">The Ecological Folk High School in Grzybów.</figcaption></figure>
+<div class="why-text">
+<p data-i18n="intro_p1" class="lede">Across Europe, rural communities are navigating profound changes. Climate disruption, rural depopulation and growing social divisions are challenging how we live, work and relate to one another. For many, especially younger generations, the future can feel difficult to imagine, let alone shape.</p>
+<p data-i18n="intro_p2">And yet, across these same landscapes, people are already finding ways forward. They are caring for the land, bringing neighbours together, reviving local knowledge and experimenting with new ways of living and working. Their efforts remind us that hope is not something we simply wait for. It is something we practise and nurture together, rooted in the places we call home.</p>
+<p data-i18n="intro_p3"><b>Changemakers for Resilient Communities</b> grew from this belief. Six organisations from six European countries, bringing together educators, agroecologists and community weavers, have joined forces to create a learning journey for people who support learning and collective action in rural places.</p>
+<p data-i18n="intro_p4">Through this course, we hope to create space to learn from one another, explore new ways of responding to uncertainty and strengthen the capacity to nurture more connected, resilient and hopeful communities.</p>
+</div>
+</section>
+
+<style>
+.ap{background:var(--band)}
+.ap .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:28px 0 20px}
+.ap button{display:flex;flex-direction:column;align-items:center;gap:10px;padding:20px 12px;min-height:44px;background:var(--card);color:var(--ink);border:2px solid transparent;border-radius:var(--rad);font:600 17px var(--text);cursor:pointer}
+.ap button[aria-selected=true]{border-color:var(--ink);box-shadow:inset 0 -6px 0 var(--acc)}
+.ap button svg{width:72px;height:72px}
+.ap .panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);background:var(--card);border-radius:var(--rad);padding:clamp(20px,3vw,36px)}
+.ap .panel h3{font-size:clamp(22px,2.4vw,28px);margin-bottom:12px}
+.ap .meet{border-left:4px solid var(--acc);padding-left:18px}
+.pimg{aspect-ratio:16/9;margin-bottom:18px}
+.ap .meet h3{font-size:20px}
+.apgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center}
+:root[data-look=c] .apgrid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);margin-top:28px}
+:root[data-look=c] .ap .tabs{margin-top:0}
+:root[data-look=c] .ap .panel{grid-template-columns:1fr}
+:root[data-look=c] .ap button svg{display:none}
+:root[data-look=c] .ap button{padding:12px 8px;font-size:15px}
+.wheel{display:block;width:100%;max-width:560px;margin:0 auto;height:auto}
+.wheel .seg{cursor:pointer;transition:opacity .3s}
+.wheel[data-sel=fhs] .seg:not([data-k=fhs]),.wheel[data-sel=agr] .seg:not([data-k=agr]),.wheel[data-sel=bio] .seg:not([data-k=bio]){opacity:.45}
+.wl{font:700 26px 'Alegreya',Georgia,serif;fill:#1c2430}
+@media(max-width:860px){:root[data-look=c] .apgrid{grid-template-columns:1fr}}
+@media(max-width:700px){.ap .panel{grid-template-columns:1fr}.ap button svg{width:48px;height:48px}.ap button{font-size:14px;padding:14px 6px}}
+</style>
+<section class="band ap" id="approach"><img class="cranes only-c" src="img/birds.png" alt="" aria-hidden="true" width="1400" height="205"><div class="wrap">
+<h2 data-i18n="ideas_h">Three ideas at one table</h2>
+<div class="apgrid"><div class="only-c wheelbox"><svg class="wheel" id="wheel" viewBox="0 0 700 700" role="img" data-i18n-aria="wheel_alt" aria-label="An illustrated wheel in three parts: a folk high school with people singing, a tomato plant in a field, and a river with villages on both banks. A small light shines in the middle where the three meet.">
+<defs>
+<clipPath id="c-fhs"><path d="M350 350 L149.1 234.0 A232 232 0 0 1 550.9 234.0Z"/></clipPath>
+<clipPath id="c-agr"><path d="M350 350 L550.9 234.0 A232 232 0 0 1 350.0 582.0Z"/></clipPath>
+<clipPath id="c-bio"><path d="M350 350 L350.0 582.0 A232 232 0 0 1 149.1 234.0Z"/></clipPath>
+<path id="tp-fhs" d="M149.3 181.6 A262 262 0 0 1 550.7 181.6"/>
+<path id="tp-agr" d="M398.6 625.7 A280 280 0 0 0 613.1 254.2"/>
+<path id="tp-bio" d="M86.9 254.2 A280 280 0 0 0 301.4 625.7"/>
+</defs>
+<g class="seg" data-k="fhs">
+<path d="M90.2 200.0 A300 300 0 0 1 609.8 200.0 L557.8 230.0 A240 240 0 0 0 142.2 230.0Z" fill="#EFDDAE"/>
+<text class="wl"><textPath href="#tp-fhs" startOffset="50%" text-anchor="middle" data-i18n="lab_fhs">Grundtvigian Pedagogy</textPath></text>
+<g clip-path="url(#c-fhs)"><path d="M350 350 L149.1 234.0 A232 232 0 0 1 550.9 234.0Z" fill="#F5EBD4"/>
+<circle cx="300" cy="190" r="78" fill="#E0C27C"/>
+<path d="M90 250 C180 214 260 222 330 236 S470 226 610 246 L610 360 L90 360Z" fill="#B0AC75"/>
+<path d="M90 286 C200 268 300 282 360 290 S520 280 610 292 L610 360 L90 360Z" fill="#AAB934"/>
+<path d="M248 236 L276 210 L304 236 L304 272 L248 272Z" fill="#394C5E"/><rect x="304" y="238" width="58" height="34" fill="#394C5E"/><path d="M304 238 L362 238 L356 230 L310 230Z" fill="#394C5E"/><rect x="266" y="246" width="9" height="12" fill="#E0C27C"/>
+<path d="M248 272 L304 272 L292 292 L238 292Z" fill="#7E7E49"/>
+<path transform="translate(392 160) scale(1.0)" fill="#3C6CA5" d="M-14 2 C-8 -1 4 -1 12 0 L18 -2 L15 2 C8 4 -4 4 -14 2Z M-2 0 C0 -6 3 -11 6 -13 C5 -8 4 -4 5 0Z"/><path transform="translate(426 146) scale(0.9)" fill="#3C6CA5" d="M-14 2 C-8 -1 4 -1 12 0 L18 -2 L15 2 C8 4 -4 4 -14 2Z M-2 0 C0 -6 3 -11 6 -13 C5 -8 4 -4 5 0Z"/><path transform="translate(452 170) scale(0.8)" fill="#3C6CA5" d="M-14 2 C-8 -1 4 -1 12 0 L18 -2 L15 2 C8 4 -4 4 -14 2Z M-2 0 C0 -6 3 -11 6 -13 C5 -8 4 -4 5 0Z"/><path transform="translate(204 172) scale(0.9)" fill="#3C6CA5" d="M-14 2 C-8 -1 4 -1 12 0 L18 -2 L15 2 C8 4 -4 4 -14 2Z M-2 0 C0 -6 3 -11 6 -13 C5 -8 4 -4 5 0Z"/>
+</g></g>
+<g class="seg" data-k="agr">
+<path d="M609.8 200.0 A300 300 0 0 1 350.0 650.0 L350.0 590.0 A240 240 0 0 0 557.8 230.0Z" fill="#E2E0C4"/>
+<text class="wl"><textPath href="#tp-agr" startOffset="50%" text-anchor="middle" data-i18n="lab_agr">Agroecology</textPath></text>
+<g clip-path="url(#c-agr)"><path d="M350 350 L550.9 234.0 A232 232 0 0 1 350.0 582.0Z" fill="#B0AC75"/>
+<path d="M350 330 C430 300 520 292 640 300 L640 700 L350 700Z" fill="#B0AC75"/>
+<path d="M350 300 C420 286 480 288 560 296 C520 306 450 318 350 336Z" fill="#AAB934"/>
+<circle cx="380" cy="360" r="7" fill="#AAB934"/><circle cx="414" cy="360" r="7" fill="#798C3B"/><circle cx="448" cy="360" r="7" fill="#798C3B"/><circle cx="482" cy="360" r="7" fill="#798C3B"/><circle cx="516" cy="360" r="7" fill="#798C3B"/><circle cx="550" cy="360" r="7" fill="#AAB934"/><circle cx="584" cy="360" r="7" fill="#798C3B"/><circle cx="618" cy="360" r="7" fill="#798C3B"/><circle cx="397" cy="390" r="7" fill="#798C3B"/><circle cx="431" cy="390" r="7" fill="#798C3B"/><circle cx="465" cy="390" r="7" fill="#798C3B"/><circle cx="499" cy="390" r="7" fill="#798C3B"/><circle cx="533" cy="390" r="7" fill="#AAB934"/><circle cx="567" cy="390" r="7" fill="#798C3B"/><circle cx="601" cy="390" r="7" fill="#798C3B"/><circle cx="635" cy="390" r="7" fill="#798C3B"/><circle cx="380" cy="420" r="7" fill="#798C3B"/><circle cx="414" cy="420" r="7" fill="#798C3B"/><circle cx="448" cy="420" r="7" fill="#798C3B"/><circle cx="482" cy="420" r="7" fill="#AAB934"/><circle cx="516" cy="420" r="7" fill="#798C3B"/><circle cx="550" cy="420" r="7" fill="#798C3B"/><circle cx="584" cy="420" r="7" fill="#798C3B"/><circle cx="618" cy="420" r="7" fill="#798C3B"/><circle cx="397" cy="450" r="7" fill="#798C3B"/><circle cx="431" cy="450" r="7" fill="#798C3B"/><circle cx="465" cy="450" r="7" fill="#AAB934"/><circle cx="499" cy="450" r="7" fill="#798C3B"/><circle cx="533" cy="450" r="7" fill="#798C3B"/><circle cx="567" cy="450" r="7" fill="#798C3B"/><circle cx="601" cy="450" r="7" fill="#798C3B"/><circle cx="635" cy="450" r="7" fill="#AAB934"/><circle cx="380" cy="480" r="7" fill="#798C3B"/><circle cx="414" cy="480" r="7" fill="#AAB934"/><circle cx="448" cy="480" r="7" fill="#798C3B"/><circle cx="482" cy="480" r="7" fill="#798C3B"/><circle cx="516" cy="480" r="7" fill="#798C3B"/><circle cx="550" cy="480" r="7" fill="#798C3B"/><circle cx="584" cy="480" r="7" fill="#AAB934"/><circle cx="618" cy="480" r="7" fill="#798C3B"/><circle cx="397" cy="510" r="7" fill="#AAB934"/><circle cx="431" cy="510" r="7" fill="#798C3B"/><circle cx="465" cy="510" r="7" fill="#798C3B"/><circle cx="499" cy="510" r="7" fill="#798C3B"/><circle cx="533" cy="510" r="7" fill="#798C3B"/><circle cx="567" cy="510" r="7" fill="#AAB934"/><circle cx="601" cy="510" r="7" fill="#798C3B"/><circle cx="635" cy="510" r="7" fill="#798C3B"/><circle cx="380" cy="540" r="7" fill="#798C3B"/><circle cx="414" cy="540" r="7" fill="#798C3B"/><circle cx="448" cy="540" r="7" fill="#798C3B"/><circle cx="482" cy="540" r="7" fill="#798C3B"/><circle cx="516" cy="540" r="7" fill="#AAB934"/><circle cx="550" cy="540" r="7" fill="#798C3B"/><circle cx="584" cy="540" r="7" fill="#798C3B"/><circle cx="618" cy="540" r="7" fill="#798C3B"/>
+</g></g>
+<g class="seg" data-k="bio">
+<path d="M350.0 650.0 A300 300 0 0 1 90.2 200.0 L142.2 230.0 A240 240 0 0 0 350.0 590.0Z" fill="#CDD2E6"/>
+<text class="wl"><textPath href="#tp-bio" startOffset="50%" text-anchor="middle" data-i18n="lab_bio">Bioregional Weaving</textPath></text>
+<g clip-path="url(#c-bio)"><path d="M350 350 L350.0 582.0 A232 232 0 0 1 149.1 234.0Z" fill="#DFDCC7"/>
+<path d="M40 330 C120 300 200 314 352 340 L352 700 L40 700Z" fill="#F5EBD4"/>
+<path d="M40 380 C140 368 240 386 352 392 L352 470 C250 462 150 476 40 470Z" fill="#2C4390"/>
+<path d="M40 470 C150 476 250 462 352 470 L352 700 L40 700Z" fill="#B0AC75"/>
+<circle cx="120" cy="510" r="6" fill="#798C3B"/><circle cx="156" cy="510" r="6" fill="#798C3B"/><circle cx="192" cy="510" r="6" fill="#798C3B"/><circle cx="228" cy="510" r="6" fill="#798C3B"/><circle cx="264" cy="510" r="6" fill="#798C3B"/><circle cx="300" cy="510" r="6" fill="#798C3B"/><circle cx="138" cy="540" r="6" fill="#798C3B"/><circle cx="174" cy="540" r="6" fill="#798C3B"/><circle cx="210" cy="540" r="6" fill="#798C3B"/><circle cx="246" cy="540" r="6" fill="#798C3B"/><circle cx="282" cy="540" r="6" fill="#798C3B"/><circle cx="318" cy="540" r="6" fill="#798C3B"/><circle cx="120" cy="570" r="6" fill="#798C3B"/><circle cx="156" cy="570" r="6" fill="#798C3B"/><circle cx="192" cy="570" r="6" fill="#798C3B"/><circle cx="228" cy="570" r="6" fill="#798C3B"/><circle cx="264" cy="570" r="6" fill="#798C3B"/><circle cx="300" cy="570" r="6" fill="#798C3B"/><circle cx="138" cy="600" r="6" fill="#798C3B"/><circle cx="174" cy="600" r="6" fill="#798C3B"/><circle cx="210" cy="600" r="6" fill="#798C3B"/><circle cx="246" cy="600" r="6" fill="#798C3B"/><circle cx="282" cy="600" r="6" fill="#798C3B"/><circle cx="318" cy="600" r="6" fill="#798C3B"/>
+<path d="M150 380 L166 366 L182 380 L182 398 L150 398Z" fill="#394C5E"/><rect x="161" y="384" width="6" height="8" fill="#E0C27C"/>
+<path transform="translate(120 318) scale(0.9)" fill="#3C6CA5" d="M-14 2 C-8 -1 4 -1 12 0 L18 -2 L15 2 C8 4 -4 4 -14 2Z M-2 0 C0 -6 3 -11 6 -13 C5 -8 4 -4 5 0Z"/><path transform="translate(160 304) scale(0.8)" fill="#3C6CA5" d="M-14 2 C-8 -1 4 -1 12 0 L18 -2 L15 2 C8 4 -4 4 -14 2Z M-2 0 C0 -6 3 -11 6 -13 C5 -8 4 -4 5 0Z"/><path transform="translate(250 322) scale(0.9)" fill="#3C6CA5" d="M-14 2 C-8 -1 4 -1 12 0 L18 -2 L15 2 C8 4 -4 4 -14 2Z M-2 0 C0 -6 3 -11 6 -13 C5 -8 4 -4 5 0Z"/>
+</g></g>
+<line x1="350" y1="350" x2="90.2" y2="200.0" stroke="var(--bg)" stroke-width="6"/>
+<line x1="350" y1="350" x2="609.8" y2="200.0" stroke="var(--bg)" stroke-width="6"/>
+<line x1="350" y1="350" x2="350.0" y2="650.0" stroke="var(--bg)" stroke-width="6"/>
+<circle cx="350" cy="350" r="236" fill="none" stroke="var(--bg)" stroke-width="6"/>
+<circle cx="350" cy="350" r="52" fill="#F7F5EE"/><circle cx="350" cy="350" r="34" fill="#E0C27C"/>
+</svg><p class="note" style="text-align:center;margin-top:8px" data-i18n="ideas_instr">Choose a part of the wheel, or one of the three names.</p></div><div class="apmain">
+<div class="tabs" role="tablist" aria-label="Three approaches">
+<button role="tab" id="t-fhs" aria-selected="true" aria-controls="panel" data-k="fhs"><svg viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M12 60V32L36 14l24 18v28Z"/><path d="M6 36 36 12l30 24"/><path d="M30 60V44h12v16"/><circle cx="36" cy="30" r="4" fill="var(--acc)" stroke="none"/></svg><span data-i18n="lab_fhs">Grundtvigian Pedagogy</span></button>
+<button role="tab" id="t-agr" aria-selected="false" aria-controls="panel" data-k="agr"><svg viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M36 62V28"/><path d="M36 40c-12 0-18-8-18-18 10 0 18 6 18 18Z"/><path d="M36 32c12 0 18-8 18-18-10 0-18 6-18 18Z"/><path d="M14 62h44"/><circle cx="24" cy="62" r="3" fill="var(--acc)" stroke="none"/><circle cx="48" cy="62" r="3" fill="var(--acc)" stroke="none"/></svg><span data-i18n="lab_agr">Agroecology</span></button>
+<button role="tab" id="t-bio" aria-selected="false" aria-controls="panel" data-k="bio"><svg viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M8 20c14 0 14 12 28 12s14-12 28-12"/><path d="M8 38c14 0 14 12 28 12s14-12 28-12" stroke="var(--line)"/><path d="M8 56c14 0 14 8 28 8s14-8 28-8"/><circle cx="36" cy="32" r="4" fill="var(--acc)" stroke="none"/></svg><span data-i18n="lab_bio">Bioregional Weaving</span></button>
+</div>
+<div class="panel" id="panel" role="tabpanel" aria-live="polite">
+<div><h3 id="p-h">Awakening the Human Heart</h3><p class="psub" id="p-s">Grundtvigian Pedagogy</p><p id="p-t">Learning begins with people and the relationships we build. Through dialogue, storytelling and shared experiences, we nurture personal growth, a sense of belonging and the confidence to imagine different possibilities. It reminds us that meaningful change begins with how we learn to see ourselves and one another.</p></div>
+<div class="meet"><h3 data-i18n="meet_h">Where they meet</h3><p data-i18n="meet_p1">Each idea has its own history and its own people. As far as we know, they have rarely shared a classroom.</p><p data-i18n="meet_p2">Together, these three approaches connect personal transformation, ecological awareness and collective action. They invite us to see how people, food and place are deeply intertwined, and how nurturing these relationships can help build more resilient futures.</p></div>
+</div>
+</div></div></div></section>
+
+<style>
+.course .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px);align-items:center}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--band);border-radius:var(--rad);padding:20px 16px;display:flex;flex-direction:column;gap:6px}
+.facts b{font-family:var(--disp);font-size:clamp(28px,3.4vw,40px);line-height:1;color:var(--ink)}
+:root[data-look=b] .facts b{font-size:clamp(22px,2.6vw,32px)}
+:root[data-look=c] .facts li{border-top:4px solid var(--acc);background:transparent;padding-inline:0}
+:root[data-look=a] .facts li{border-top:4px solid var(--acc);background:transparent;padding-inline:0}
+.course .cta{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:22px}
+@media(max-width:760px){.course .wrap{grid-template-columns:1fr}}
+@media(max-width:460px){.facts{grid-template-columns:1fr}}
+</style>
+<section class="band course" id="course"><div class="wrap">
+<div>
+<h2 data-i18n="course_h">For people who help others learn</h2>
+<img class="photo" src="img/textile.jpg" data-i18n-alt="alt_textile" alt="Students cutting and pinning fabric in a textile class at a Danish folk high school" width="1400" height="1400" style="aspect-ratio:4/3;margin:18px 0 6px"><p style="margin-top:14px" data-i18n="course_p">Perhaps you teach adults, lead a folk high school class, work with young people or bring neighbours to the same table. If you do this in a rural place, we wrote this course with you in mind. It is taught in English.</p>
+</div>
+<div>
+<ul class="facts"><li><b data-i18n="f1_n">5 days</b><span data-i18n="f1_t">hosted at an ecological folk high school in Grzybów, Poland</span><span class="when" data-i18n="f1_w">April 2027</span></li><li><b data-i18n="f2_n">8 modules</b><span data-i18n="f2_t">online, twice a month</span><span class="when" data-i18n="f2_w">May 2027 to January 2028</span></li><li><b data-i18n="f3_n">4 days</b><span data-i18n="f3_t">at a folk high school in Denmark, to close</span><span class="when" data-i18n="f3_w">February 2028</span></li></ul>
+<p class="fnote" data-i18n="fnote">Each module pairs knowledge sharing from educators with dedicated time for self-reflection and small-group peer learning.</p>
+<details class="fit">
+<summary data-i18n="acc_h">This journey might be for you if…</summary>
+<ul><li><b data-i18n="acc1_b">Your work is place-based.</b> <span data-i18n="acc1_t">You are actively involved in a rural community, territory or bioregion, and are interested in strengthening the relationships between people, land and local ecosystems.</span></li><li><b data-i18n="acc2_b">You have experience creating learning spaces.</b> <span data-i18n="acc2_t">You have led, co-created or supported educational spaces and learning experiences, formally or informally. This could be through teaching, facilitation, youth work, community activities, workshops or peer learning.</span></li><li><b data-i18n="acc3_b">You bring people together.</b> <span data-i18n="acc3_t">You have experience nurturing relationships, facilitating groups or supporting community-led initiatives.</span></li><li><b data-i18n="acc4_b">You have a place to put learning into practice.</b> <span data-i18n="acc4_t">You are connected to an existing community, organisation, learning setting or practice group where you can explore ideas and share what you learn.</span></li><li><b data-i18n="acc5_b">You can make the time and are ready to commit.</b> <span data-i18n="acc5_t">You are able to participate throughout the 10-month journey, make space for monthly sessions and stay actively involved in the learning process.</span></li><li><b data-i18n="acc6_b">You are willing to learn by doing.</b> <span data-i18n="acc6_t">You are curious, open to experimentation and ready to bring new approaches into your own practice.</span></li><li><b data-i18n="acc7_b">You want to keep the learning alive beyond the course.</b> <span data-i18n="acc7_t">You are interested in sharing your experience, supporting others and contributing to a wider community of practice.</span></li></ul>
+<p data-i18n="acc_close">You do not need to be an expert or have everything figured out. What matters is a genuine connection to a rural place, some experience of creating learning with others, an active commitment to your practice and a willingness to learn and create alongside others.</p>
+</details>
+<div class="cta"><a class="btn" href="#form-link-to-follow" title="Link to the registration form follows" data-i18n="register">Register your interest</a><span class="note" data-i18n="cta_note">Applications open in February 2027.</span></div>
+</div>
+</div></section>
+
+<section class="band" id="timeline"><div class="wrap">
+<h2 data-i18n="tl_h">The next three years</h2>
+<ol class="steps"><svg class="river only-c" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 14 C120 4 220 26 340 16 S560 2 680 14 S880 28 1000 12 V30 C880 44 760 26 640 32 S400 40 300 30 S100 22 0 32Z" fill="#2C4390"/><path d="M60 22 q14-7 28 0 t28 0 M430 20 q14-7 28 0 t28 0 M800 24 q14-7 28 0 t28 0" fill="none" stroke="#7E84B9" stroke-width="3" stroke-linecap="round"/></svg>
+<li><span class="when" data-i18n="tl1_w">2026 to early 2027</span><h3 data-i18n="tl1_h">Writing</h3><p data-i18n="tl1_t">We write the course, partner by partner, module by module.</p></li>
+<li><span class="when" data-i18n="tl2_w">2027 to early 2028</span><h3 data-i18n="tl2_h">Learning</h3><p data-i18n="tl2_t">You take it with us: a week in Poland, most of a year online, a few days in Denmark.</p></li>
+<li><span class="when" data-i18n="tl3_w">2028 to 2029</span><h3 data-i18n="tl3_h">Trying</h3><p data-i18n="tl3_t">Young adults in Poland and Bulgaria join five short courses, shaped by what you designed.</p></li>
+<li><span class="when" data-i18n="tl4_w">2029</span><h3 data-i18n="tl4_h">Passing on</h3><p data-i18n="tl4_t">A free guide in four languages, so others can make the course their own.</p></li>
+</ol>
+</div></section>
+
+<div class="strip" aria-label="Placeholder photos">
+<img class="photo" src="img/woodland-circle.jpg" data-i18n-alt="alt_s1" alt="A group sitting in a circle in a woodland clearing, carving wood around a fire pit" width="1400" height="934">
+<img class="photo" src="img/lake-school.jpg" data-i18n-alt="alt_s2" alt="Folk high school students on a lawn by a lake, some doing yoga, some talking in the sun" width="1280" height="722">
+<img class="photo" src="img/young-greens.jpg" data-i18n-alt="alt_s3" alt="Four young people crouching in a field of young greens, smiling" width="610" height="458">
+</div>
+<div style="width:min(1180px,100% - 2*max(5vw,16px));margin:10px auto 0"><p class="note" style="margin:0" data-i18n="strip_note"><b>Placeholder images.</b> These photos come from folk high schools and projects elsewhere and are used for this draft only. They will be replaced with photos from the partners before launch.</p></div>
+<style>
+.people{background:var(--band)}
+.people .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin-top:28px}
+.person{background:var(--card);border-radius:var(--rad);overflow:hidden;display:flex;flex-direction:column}
+.person .ph{aspect-ratio:1/1;font-size:12px}
+.person .ph svg{width:46%;height:auto;opacity:.5}
+.person div.t{padding:16px 18px 20px;display:flex;flex-direction:column;gap:4px}
+.person h3{font-size:19px}
+.person .org{font-size:14px;font-weight:600;color:var(--soft)}
+.person p{font-size:15px;margin:6px 0 0}
+:root[data-look=b] .person{border:2px solid var(--ink)}
+</style>
+<style>
+.strip{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px;padding:0 max(5vw,16px);margin-top:clamp(36px,5vw,72px)}
+.strip img{aspect-ratio:auto;height:clamp(200px,24vw,400px)}
+@media(max-width:760px){.strip{grid-template-columns:1fr 1fr}.strip img{height:clamp(140px,34vw,260px)}.strip img:first-child{grid-column:1/-1;height:auto;aspect-ratio:3/2}}
+</style>
+<style>
+.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:11px;height:3px;background:var(--line);border-radius:3px}
+.steps li{position:relative;padding-top:36px}
+.steps li::before{content:"";position:absolute;top:0;left:0;width:22px;height:22px;border-radius:50%;background:var(--bg);border:3px solid var(--line)}
+.steps li:first-child::before{background:var(--acc);border-color:var(--ink)}
+.steps h3{font-size:19px;margin-bottom:4px}
+.steps .when{font-size:14px;font-weight:600;color:var(--soft);display:block;margin-bottom:6px;white-space:nowrap}
+.steps p{font-size:15px}
+@media(max-width:760px){.steps{grid-template-columns:1fr;gap:6px;padding-left:36px}.steps::before{left:9px;right:auto;top:0;bottom:0;width:3px;height:auto}.steps li{padding-top:0}.steps li::before{left:-36px}}
+</style>
+<style>
+.closing{background:var(--band)}
+.closing .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+input,select{font:16px var(--text);min-height:44px;padding:8px 12px;border:1.5px solid color-mix(in srgb,var(--ink) 40%,transparent);border-radius:var(--rad);background:var(--card);color:var(--ink)}
+.consent{grid-column:1/-1;flex-direction:row;align-items:flex-start;gap:10px;font-weight:400}
+.consent input{min-height:auto;width:20px;height:20px;margin-top:3px;flex:none}
+form .btn{justify-self:start}
+#thanks{grid-column:1/-1;font-weight:600}
+@media(max-width:760px){.closing .wrap,form{grid-template-columns:1fr}}
+</style>
+<style>
+footer{padding:28px max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;font-size:13px;color:var(--soft);border-top:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+.eu{display:flex;align-items:center;justify-content:center;width:160px;height:46px;border:1.5px solid currentColor;font-size:12px;flex:none}
+footer p{max-width:80ch;margin:0}
+.looks{position:fixed;right:16px;bottom:16px;z-index:9;display:flex;gap:4px;background:var(--ink);padding:5px;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.18)}
+.looks button{min-height:40px;padding:0 16px;border:0;border-radius:999px;background:transparent;color:var(--bg);font:600 14px 'Golos Text',system-ui,sans-serif;cursor:pointer}
+.looks button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
+.draw{animation:draw 2.4s ease-out .3s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+</style>
+<div class="field-strip" aria-hidden="true"><img src="img/field-strip.png" alt="" width="1596" height="270"></div>
+<section class="band people" id="project"><div class="wrap">
+<div class="head"><div><h2 data-i18n="people_h">The people and organisations behind the course</h2>
+<p style="margin:12px 0 0" data-i18n="people_intro">Meet the people helping bring this learning journey to life. Many more hands are at work, and you will meet them as the course takes shape.</p></div>
+<div class="pnav"><button type="button" id="pprev" data-i18n-aria="prev" aria-label="Previous people" aria-controls="people">&larr;</button><button type="button" id="pnext" data-i18n-aria="next" aria-label="More people" aria-controls="people">&rarr;</button></div></div>
+<div class="grid" id="people" tabindex="0" role="region" aria-label="Partner representatives"></div>
+<p class="note" style="margin-top:16px" data-i18n="people_note">Photos are placeholders. Bios are drafted from public sources, for each person to rewrite in their own words.</p>
+</div></section>
+
+<footer id="contact">
+<div class="fund"><img class="eu-logo" src="img/eu-cofunded.png" width="900" height="938" data-i18n-alt="emblem" alt="Co-funded by the European Union">
+<p data-i18n="eu">Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the Foundation for the Development of the Education System (FRSE). Neither the European Union nor the granting authority can be held responsible for them. Project number to confirm.</p></div>
+<ul class="logos" aria-label="Partner organisations"><li class="txt">Ecological Folk High School<br><small>logo to follow</small></li><li><img src="img/logo-botanica.png" alt="Botanica Life Foundation" height="64"></li><li><img src="img/logo-usn.png" alt="University of South-Eastern Norway" height="34"></li><li><img src="img/logo-gf.png" alt="Grundtvigsk Forum" height="34"></li><li><img src="img/logo-sc.png" alt="Schola Campesina" height="52"></li><li class="txt">Bioregional Weaving Labs<br><small>logo to follow</small></li></ul>
+<p class="legal"><span data-i18n="licence">Course materials are shared under a Creative Commons licence (CC BY 4.0) [to confirm].</span><a href="#privacy" id="privacy" data-i18n="privacy_link">Privacy statement</a><span data-i18n="bwl_footer">The rest of the Bioregional Weaving Labs footer follows here.</span></p>
+</footer>
+
+<script>
+const I18N={"draft": {"en": "<b>Draft for the RAP team.</b> Not public. Bios and two logos are still to be confirmed.", "pl": "<b>Wersja robocza dla zespołu RAP.</b> Niepubliczna. Biogramy i dwa logotypy czekają na potwierdzenie.", "bg": "<b>Работна версия за екипа на RAP.</b> Не е публична. Биографиите и две от логата предстои да бъдат потвърдени.", "uk": "<b>Робоча версія для команди RAP.</b> Не публічна. Біографії та два логотипи ще потрібно підтвердити."}, "mark": {"en": "Changemakers for Resilient Communities", "pl": "Changemakers for Resilient Communities", "bg": "Changemakers for Resilient Communities", "uk": "Changemakers for Resilient Communities"}, "nav_home": {"en": "Home", "pl": "Strona główna", "bg": "Начало", "uk": "Головна"}, "nav_course": {"en": "The course", "pl": "Kurs", "bg": "Курсът", "uk": "Курс"}, "nav_project": {"en": "The project", "pl": "Projekt", "bg": "Проектът", "uk": "Проєкт"}, "nav_contact": {"en": "Contact", "pl": "Kontakt", "bg": "Контакт", "uk": "Контакти"}, "hero_h1": {"en": "Growing the knowledge, relationships and courage to shape more resilient rural futures.", "pl": "Rozwijać wiedzę, relacje i odwagę, by kształtować bardziej odporną przyszłość obszarów wiejskich.", "bg": "Да развиваме знанията, връзките и смелостта, за да изграждаме по-устойчиво бъдеще за селските райони.", "uk": "Розвивати знання, стосунки та сміливість, щоб творити стійкіше майбутнє сільських громад."}, "hero_sub": {"en": "A learning journey for those who help people learn, connect and take action in rural communities.", "pl": "Ścieżka edukacyjna dla osób, które pomagają innym uczyć się, nawiązywać więzi i działać w społecznościach wiejskich.", "bg": "Обучителен път за хората, които помагат на другите да учат, да се свързват и да действат в селските общности.", "uk": "Навчальний шлях для тих, хто допомагає людям навчатися, налагоджувати зв’язки й діяти в сільських громадах."}, "bubble": {"en": "For educators · from spring 2027", "pl": "Dla edukatorów · od wiosny 2027", "bg": "За преподаватели и обучители · от пролетта на 2027", "uk": "Для освітян · з весни 2027"}, "register": {"en": "Register your interest", "pl": "Zgłoś zainteresowanie", "bg": "Заявете интерес", "uk": "Висловити зацікавленість"}, "proj": {"en": "An Erasmus+ Cooperation Partnership of six organisations in Poland, Bulgaria, Norway, Denmark, Italy and the Netherlands, 2026 to 2029", "pl": "Partnerstwo współpracy Erasmus+ sześciu organizacji z Polski, Bułgarii, Norwegii, Danii, Włoch i Holandii, lata 2026–2029", "bg": "Партньорство за сътрудничество по Еразъм+ между шест организации от Полша, България, Норвегия, Дания, Италия и Нидерландия, 2026–2029 г.", "uk": "Партнерство співпраці Erasmus+ шести організацій із Польщі, Болгарії, Норвегії, Данії, Італії та Нідерландів, 2026–2029 роки"}, "hero_alt": {"en": "A flat illustration of a river valley under a large ochre sun: a farmhouse with a lit window on a green hill, rows of trees, a blue river and a long line of birds in flight.", "pl": "Płaska ilustracja doliny rzeki pod dużym ochrowym słońcem: dom z oświetlonym oknem na zielonym wzgórzu, rzędy drzew, niebieska rzeka i długi klucz lecących ptaków.", "bg": "Плоска илюстрация на речна долина под голямо охрено слънце: къща с осветен прозорец на зелен хълм, редици дървета, синя река и дълго ято летящи птици.", "uk": "Пласка ілюстрація річкової долини під великим вохристим сонцем: хата з освітленим вікном на зеленому пагорбі, ряди дерев, синя річка і довгий ключ птахів у польоті."}, "intro_h": {"en": "Where can we find hope in times of change?", "pl": "Gdzie szukać nadziei w czasach zmian?", "bg": "Къде да намерим надежда във времена на промяна?", "uk": "Де знайти надію в часи змін?"}, "intro_p1": {"en": "Across Europe, rural communities are navigating profound changes. Climate disruption, rural depopulation and growing social divisions are challenging how we live, work and relate to one another. For many, especially younger generations, the future can feel difficult to imagine, let alone shape.", "pl": "W całej Europie społeczności wiejskie przechodzą głębokie przemiany. Zmiany klimatu, wyludnianie się wsi i narastające podziały społeczne podważają to, jak żyjemy, pracujemy i odnosimy się do siebie nawzajem. Dla wielu osób, zwłaszcza z młodszych pokoleń, przyszłość bywa trudna do wyobrażenia, a co dopiero do kształtowania.", "bg": "В цяла Европа селските общности преминават през дълбоки промени. Климатичните сътресения, обезлюдяването на селата и задълбочаващите се социални разделения поставят под въпрос начина, по който живеем, работим и се отнасяме един към друг. За мнозина, особено за по-младите поколения, бъдещето е трудно дори да си го представят, камо ли да го оформят.", "uk": "По всій Європі сільські громади переживають глибокі зміни. Кліматичні потрясіння, знелюднення сіл і поглиблення суспільних розколів ставлять під сумнів те, як ми живемо, працюємо і ставимося одне до одного. Для багатьох, особливо для молодших поколінь, майбутнє буває важко навіть уявити, не кажучи вже про те, щоб його творити."}, "intro_p2": {"en": "And yet, across these same landscapes, people are already finding ways forward. They are caring for the land, bringing neighbours together, reviving local knowledge and experimenting with new ways of living and working. Their efforts remind us that hope is not something we simply wait for. It is something we practise and nurture together, rooted in the places we call home.", "pl": "A jednak w tych samych miejscach ludzie już znajdują drogi naprzód. Dbają o ziemię, zbliżają do siebie sąsiadów, przywracają lokalną wiedzę i próbują nowych sposobów życia i pracy. Ich wysiłki przypominają, że na nadzieję nie wystarczy czekać. Nadzieję praktykujemy i pielęgnujemy wspólnie, zakorzenioną w miejscach, które nazywamy domem.", "bg": "И въпреки това, по същите тези места хората вече намират пътища напред. Грижат се за земята, събират съседите заедно, съживяват местните знания и опитват нови начини на живот и работа. Усилията им ни напомнят, че надеждата не е нещо, което просто чакаме. Тя е нещо, което практикуваме и отглеждаме заедно, вкоренена в местата, които наричаме дом.", "uk": "І все ж у цих самих місцях люди вже знаходять шляхи вперед. Вони дбають про землю, гуртують сусідів, відроджують місцеві знання й пробують нові способи жити та працювати. Їхні зусилля нагадують нам, що надії не варто просто чекати. Її практикують і плекають разом, укоріненою в місцях, які ми називаємо домом."}, "intro_p3": {"en": "<b>Changemakers for Resilient Communities</b> grew from this belief. Six organisations from six European countries, bringing together educators, agroecologists and community weavers, have joined forces to create a learning journey for people who support learning and collective action in rural places.", "pl": "Z tego przekonania wyrósł projekt <b>Changemakers for Resilient Communities</b>. Sześć organizacji z sześciu krajów Europy, skupiających edukatorów, agroekologów i animatorów społeczności, połączyło siły, by stworzyć ścieżkę edukacyjną dla osób, które wspierają uczenie się i wspólne działanie na wsi.", "bg": "<b>Changemakers for Resilient Communities</b> израсна от това убеждение. Шест организации от шест европейски държави, които събират преподаватели, агроеколози и хора, изграждащи връзки в общностите, обединиха сили, за да създадат обучителен път за хората, които подкрепят ученето и общите действия в селските райони.", "uk": "Із цього переконання виріс проєкт <b>Changemakers for Resilient Communities</b>. Шість організацій із шести європейських країн, серед яких освітяни, агроекологи й ті, хто плете зв’язки в громадах, об’єднали зусилля, щоб створити навчальний шлях для людей, які підтримують навчання та спільні дії в сільській місцевості."}, "intro_p4": {"en": "Through this course, we hope to create space to learn from one another, explore new ways of responding to uncertainty and strengthen the capacity to nurture more connected, resilient and hopeful communities.", "pl": "Mamy nadzieję, że ten kurs stworzy przestrzeń, by uczyć się od siebie nawzajem, szukać nowych odpowiedzi na niepewność i wzmacniać zdolność do budowania bardziej połączonych, odpornych i pełnych nadziei społeczności.", "bg": "Чрез този курс се надяваме да създадем пространство, в което да се учим един от друг, да търсим нови начини да отговаряме на несигурността и да укрепваме способността да изграждаме по-свързани, устойчиви и изпълнени с надежда общности.", "uk": "Цим курсом ми прагнемо створити простір, щоб навчатися одне в одного, шукати нові відповіді на невизначеність і зміцнювати здатність плекати більш згуртовані, стійкі й сповнені надії громади."}, "grz_cap": {"en": "The Ecological Folk High School in Grzybów.", "pl": "Ekologiczny Uniwersytet Ludowy w Grzybowie.", "bg": "Екологичното народно висше училище в Гжибув.", "uk": "Екологічна народна вища школа в Гжибові."}, "grz_alt": {"en": "The entrance of the Ecological Folk High School in Grzybów, with a welcome map and guests arriving.", "pl": "Wejście do Ekologicznego Uniwersytetu Ludowego w Grzybowie, z mapą powitalną i przyjeżdżającymi gośćmi.", "bg": "Входът на Екологичното народно висше училище в Гжибув, с карта за посрещане и пристигащи гости.", "uk": "Вхід до Екологічної народної вищої школи в Гжибові з картою-привітанням і гостями, що прибувають."}, "ideas_h": {"en": "Three ideas at one table", "pl": "Trzy idee przy jednym stole", "bg": "Три идеи на една маса", "uk": "Три ідеї за одним столом"}, "ideas_instr": {"en": "Choose a part of the wheel, or one of the three names.", "pl": "Wybierz część koła albo jedną z trzech nazw.", "bg": "Изберете част от колелото или едно от трите имена.", "uk": "Оберіть частину кола або одну з трьох назв."}, "lab_fhs": {"en": "Grundtvigian Pedagogy", "pl": "Pedagogika Grundtviga", "bg": "Педагогиката на Грундтвиг", "uk": "Педагогіка Грундтвіга"}, "lab_agr": {"en": "Agroecology", "pl": "Agroekologia", "bg": "Агроекология", "uk": "Агроекологія"}, "lab_bio": {"en": "Bioregional Weaving", "pl": "Tkanie bioregionalne", "bg": "Биорегионално тъкане", "uk": "Біорегіональне ткацтво"}, "fhs_t": {"en": "Awakening the Human Heart", "pl": "Budzenie ludzkiego serca", "bg": "Събуждане на човешкото сърце", "uk": "Пробудження людського серця"}, "fhs_x": {"en": "Learning begins with people and the relationships we build. Through dialogue, storytelling and shared experiences, we nurture personal growth, a sense of belonging and the confidence to imagine different possibilities. It reminds us that meaningful change begins with how we learn to see ourselves and one another.", "pl": "Uczenie się zaczyna się od ludzi i relacji, które budujemy. Poprzez dialog, opowiadanie historii i wspólne doświadczenia wspieramy rozwój osobisty, poczucie przynależności i odwagę, by wyobrazić sobie inne możliwości. Przypomina nam to, że prawdziwa zmiana zaczyna się od tego, jak uczymy się patrzeć na siebie i na siebie nawzajem.", "bg": "Ученето започва с хората и връзките, които изграждаме. Чрез диалог, разказване на истории и споделен опит подкрепяме личностното израстване, чувството за принадлежност и увереността да си представим други възможности. То ни напомня, че истинската промяна започва с това как се учим да виждаме себе си и другите.", "uk": "Навчання починається з людей і стосунків, які ми будуємо. Через діалог, розповідання історій і спільний досвід ми підтримуємо особистісне зростання, відчуття належності та сміливість уявляти інші можливості. Воно нагадує нам, що справжні зміни починаються з того, як ми вчимося бачити себе й одне одного."}, "agr_t": {"en": "Reconnecting with the Language of Nature", "pl": "Powrót do języka natury", "bg": "Да чуем отново езика на природата", "uk": "Знову почути мову природи"}, "agr_x": {"en": "Farming that works with soil, water and weather sustained by communities and their sense of territory. Also a question of who decides about food and land, and whose knowledge counts. In agroecology schools, what a farmer has learned over forty seasons sits beside what a scientist has measured. A tomato can open a conversation about health, fairness and the future of a village.", "pl": "Rolnictwo, które współpracuje z glebą, wodą i pogodą, wspierane przez społeczności i ich poczucie związku z własnym terytorium. To także pytanie o to, kto decyduje o żywności i ziemi oraz czyja wiedza się liczy. W szkołach agroekologii to, czego rolnik nauczył się przez czterdzieści sezonów, stoi obok tego, co zmierzył naukowiec. Pomidor może otworzyć rozmowę o zdrowiu, sprawiedliwości i przyszłości wsi.", "bg": "Земеделие, което работи с почвата, водата и времето и се крепи на общностите и тяхната връзка с територията. То е и въпрос за това кой решава за храната и земята и чии знания имат значение. В агроекологичните училища наученото от един фермер за четиридесет сезона стои редом с измереното от учения. Един домат може да отвори разговор за здравето, справедливостта и бъдещето на едно село.", "uk": "Землеробство, що працює з ґрунтом, водою і погодою та тримається на громадах і їхньому відчутті своєї території. Це також питання про те, хто вирішує щодо їжі та землі і чиї знання мають значення. У школах агроекології те, чого фермер навчився за сорок сезонів, стоїть поряд із тим, що виміряв науковець. Помідор може відкрити розмову про здоров’я, справедливість і майбутнє села."}, "bio_t": {"en": "Weaving the Living Landscape", "pl": "Tkanie żywego krajobrazu", "bg": "Да тъчем живия пейзаж", "uk": "Ткати живий краєвид"}, "bio_x": {"en": "Places thrive through the relationships between people, communities and the natural world. Bioregional weaving brings different voices, knowledge and resources together to strengthen these connections and create shared possibilities for change. It helps us move from individual efforts towards collective action for whole places.", "pl": "Miejsca rozkwitają dzięki relacjom między ludźmi, społecznościami i światem przyrody. Tkanie bioregionalne łączy różne głosy, wiedzę i zasoby, by wzmacniać te więzi i tworzyć wspólne możliwości zmiany. Pomaga przejść od indywidualnych wysiłków do wspólnego działania na rzecz całych miejsc.", "bg": "Местата процъфтяват благодарение на връзките между хората, общностите и природата. Биорегионалното тъкане събира различни гласове, знания и ресурси, за да укрепи тези връзки и да създаде общи възможности за промяна. То ни помага да преминем от отделни усилия към общи действия за цели места.", "uk": "Місця процвітають завдяки стосункам між людьми, громадами та світом природи. Біорегіональне ткацтво поєднує різні голоси, знання та ресурси, щоб зміцнювати ці зв’язки й творити спільні можливості для змін. Воно допомагає перейти від окремих зусиль до спільних дій заради цілих місць."}, "meet_h": {"en": "Where they meet", "pl": "Gdzie się spotykają", "bg": "Къде се срещат", "uk": "Де вони зустрічаються"}, "meet_p1": {"en": "Each idea has its own history and its own people. As far as we know, they have rarely shared a classroom.", "pl": "Każda z tych idei ma własną historię i własnych ludzi. O ile wiemy, rzadko dzieliły jedną salę.", "bg": "Всяка от тези идеи има своя история и свои хора. Доколкото знаем, рядко са делили една класна стая.", "uk": "Кожна з цих ідей має власну історію і власних людей. Наскільки нам відомо, вони рідко зустрічалися в одному класі."}, "meet_p2": {"en": "Together, these three approaches connect personal transformation, ecological awareness and collective action. They invite us to see how people, food and place are deeply intertwined, and how nurturing these relationships can help build more resilient futures.", "pl": "Razem te trzy podejścia łączą przemianę osobistą, świadomość ekologiczną i wspólne działanie. Zapraszają, by zobaczyć, jak głęboko splecione są ze sobą ludzie, żywność i miejsce oraz jak pielęgnowanie tych relacji może pomóc budować bardziej odporną przyszłość.", "bg": "Заедно тези три подхода свързват личната промяна, екологичното съзнание и общите действия. Те ни канят да видим колко дълбоко са преплетени хората, храната и мястото и как грижата за тези връзки може да помогне за изграждането на по-устойчиво бъдеще.", "uk": "Разом ці три підходи поєднують особисту трансформацію, екологічну свідомість і спільні дії. Вони запрошують побачити, як глибоко переплетені люди, їжа та місце, і як плекання цих зв’язків може допомогти будувати стійкіше майбутнє."}, "wheel_alt": {"en": "An illustrated wheel in three parts: a folk high school with people singing, a tomato plant in a field, and a river with villages on both banks. A small light shines in the middle where the three meet.", "pl": "Ilustrowane koło w trzech częściach: uniwersytet ludowy ze śpiewającymi ludźmi, krzak pomidora na polu oraz rzeka z wioskami na obu brzegach. W środku, gdzie się spotykają, świeci małe światło.", "bg": "Илюстрирано колело от три части: народно училище с пеещи хора, доматено растение в поле и река със села на двата бряга. В средата, където трите се срещат, свети малка светлина.", "uk": "Ілюстроване коло з трьох частин: народна школа з людьми, що співають, кущ помідора в полі та річка із селами на обох берегах. Посередині, де три частини сходяться, світить невеликий вогник."}, "course_h": {"en": "For people who help others learn", "pl": "Dla osób, które pomagają innym się uczyć", "bg": "За хората, които помагат на другите да учат", "uk": "Для тих, хто допомагає іншим навчатися"}, "course_p": {"en": "Perhaps you teach adults, lead a folk high school class, work with young people or bring neighbours to the same table. If you do this in a rural place, we wrote this course with you in mind. It is taught in English.", "pl": "Może uczysz dorosłych, prowadzisz zajęcia na uniwersytecie ludowym, pracujesz z młodzieżą albo gromadzisz sąsiadów przy jednym stole. Jeśli robisz to na wsi, ten kurs powstał z myślą o Tobie. Zajęcia prowadzone są w języku angielskim.", "bg": "Може би обучавате възрастни, водите занимания в народно висше училище, работите с млади хора или събирате съседите около една маса. Ако правите това в селски район, създадохме този курс с мисъл за вас. Курсът се провежда на английски език.", "uk": "Можливо, ви навчаєте дорослих, ведете заняття в народній вищій школі, працюєте з молоддю або збираєте сусідів за одним столом. Якщо ви робите це в сільській місцевості, ми створили цей курс саме для вас. Навчання відбувається англійською мовою."}, "f1_n": {"en": "5 days", "pl": "5 dni", "bg": "5 дни", "uk": "5 днів"}, "f1_t": {"en": "hosted at an ecological folk high school in Grzybów, Poland", "pl": "w ekologicznym uniwersytecie ludowym w Grzybowie", "bg": "в екологично народно висше училище в Гжибув, Полша", "uk": "в екологічній народній вищій школі в Гжибові, Польща"}, "f1_w": {"en": "April 2027", "pl": "kwiecień 2027", "bg": "април 2027", "uk": "квітень 2027"}, "f2_n": {"en": "8 modules", "pl": "8 modułów", "bg": "8 модула", "uk": "8 модулів"}, "f2_t": {"en": "online, twice a month", "pl": "online, dwa razy w miesiącu", "bg": "онлайн, два пъти месечно", "uk": "онлайн, двічі на місяць"}, "f2_w": {"en": "May 2027 to January 2028", "pl": "od maja 2027 do stycznia 2028", "bg": "от май 2027 до януари 2028", "uk": "з травня 2027 до січня 2028"}, "f3_n": {"en": "4 days", "pl": "4 dni", "bg": "4 дни", "uk": "4 дні"}, "f3_t": {"en": "at a folk high school in Denmark, to close", "pl": "w uniwersytecie ludowym w Danii, na zakończenie", "bg": "в народно висше училище в Дания, за завършек", "uk": "у народній вищій школі в Данії, на завершення"}, "f3_w": {"en": "February 2028", "pl": "luty 2028", "bg": "февруари 2028", "uk": "лютий 2028"}, "fnote": {"en": "Each module pairs knowledge sharing from educators with dedicated time for self-reflection and small-group peer learning.", "pl": "Każdy moduł łączy wiedzę przekazywaną przez edukatorów z czasem na refleksję i wzajemne uczenie się w małych grupach.", "bg": "Всеки модул съчетава споделяне на знания от преподаватели с отделено време за лична рефлексия и взаимно учене в малки групи.", "uk": "Кожен модуль поєднує знання від освітян із часом для саморефлексії та взаємного навчання в малих групах."}, "acc_h": {"en": "This journey might be for you if…", "pl": "Ta ścieżka może być dla Ciebie, jeśli…", "bg": "Този път може да е за вас, ако…", "uk": "Цей шлях може бути для вас, якщо…"}, "acc1_b": {"en": "Your work is place-based.", "pl": "Twoja praca jest związana z miejscem.", "bg": "Работата ви е свързана с конкретно място.", "uk": "Ваша робота пов’язана з місцем."}, "acc1_t": {"en": "You are actively involved in a rural community, territory or bioregion, and are interested in strengthening the relationships between people, land and local ecosystems.", "pl": "Aktywnie działasz w społeczności wiejskiej, na swoim terytorium lub w bioregionie i chcesz wzmacniać relacje między ludźmi, ziemią i lokalnymi ekosystemami.", "bg": "Активно участвате в живота на селска общност, територия или биорегион и искате да укрепите връзките между хората, земята и местните екосистеми.", "uk": "Ви активно залучені до життя сільської громади, території чи біорегіону і прагнете зміцнювати зв’язки між людьми, землею та місцевими екосистемами."}, "acc2_b": {"en": "You have experience creating learning spaces.", "pl": "Masz doświadczenie w tworzeniu przestrzeni do nauki.", "bg": "Имате опит в създаването на пространства за учене.", "uk": "Ви маєте досвід створення навчальних просторів."}, "acc2_t": {"en": "You have led, co-created or supported educational spaces and learning experiences, formally or informally. This could be through teaching, facilitation, youth work, community activities, workshops or peer learning.", "pl": "Masz za sobą prowadzenie, współtworzenie lub wspieranie przestrzeni i doświadczeń edukacyjnych, formalnych lub nieformalnych. Może to być nauczanie, facylitacja, praca z młodzieżą, działania społeczne, warsztaty albo wzajemne uczenie się.", "bg": "Водили сте, създавали сте заедно с други или сте подкрепяли образователни пространства и преживявания, формални или неформални. Това може да е преподаване, фасилитация, работа с младежи, дейности в общността, работилници или взаимно учене.", "uk": "Ви вели, співтворили або підтримували освітні простори й навчальний досвід, формальний чи неформальний. Це може бути викладання, фасилітація, робота з молоддю, громадська діяльність, воркшопи чи навчання одне в одного."}, "acc3_b": {"en": "You bring people together.", "pl": "Łączysz ludzi.", "bg": "Събирате хората заедно.", "uk": "Ви об’єднуєте людей."}, "acc3_t": {"en": "You have experience nurturing relationships, facilitating groups or supporting community-led initiatives.", "pl": "Masz doświadczenie w pielęgnowaniu relacji, prowadzeniu grup lub wspieraniu inicjatyw oddolnych.", "bg": "Имате опит в изграждането на връзки, фасилитирането на групи или подкрепата на инициативи, водени от общността.", "uk": "Ви маєте досвід плекання стосунків, фасилітації груп або підтримки ініціатив, що виростають із громади."}, "acc4_b": {"en": "You have a place to put learning into practice.", "pl": "Masz miejsce, w którym możesz wykorzystać to, czego się nauczysz.", "bg": "Имате място, където да приложите наученото.", "uk": "Ви маєте місце, де застосувати навчене."}, "acc4_t": {"en": "You are connected to an existing community, organisation, learning setting or practice group where you can explore ideas and share what you learn.", "pl": "Jesteś związany lub związana z istniejącą społecznością, organizacją, miejscem nauki lub grupą praktyków, gdzie możesz sprawdzać pomysły i dzielić się tym, czego się uczysz.", "bg": "Свързани сте със съществуваща общност, организация, учебна среда или практическа група, където можете да изследвате идеи и да споделяте наученото.", "uk": "Ви пов’язані з наявною громадою, організацією, навчальним середовищем чи практичною групою, де можна досліджувати ідеї й ділитися тим, чого навчаєтеся."}, "acc5_b": {"en": "You can make the time and are ready to commit.", "pl": "Możesz poświęcić czas i chcesz się zaangażować.", "bg": "Можете да отделите време и сте готови да се ангажирате.", "uk": "Ви можете знайти час і готові долучитися."}, "acc5_t": {"en": "You are able to participate throughout the 10-month journey, make space for monthly sessions and stay actively involved in the learning process.", "pl": "Możesz uczestniczyć przez całą dziesięciomiesięczną ścieżkę, znaleźć czas na comiesięczne spotkania i aktywnie brać udział w procesie uczenia się.", "bg": "Можете да участвате през целия десетмесечен път, да отделяте време за ежемесечните срещи и да участвате активно в процеса на учене.", "uk": "Ви можете брати участь упродовж усього десятимісячного шляху, виділяти час на щомісячні зустрічі та активно долучатися до навчання."}, "acc6_b": {"en": "You are willing to learn by doing.", "pl": "Chcesz uczyć się przez działanie.", "bg": "Готови сте да учите чрез действие.", "uk": "Ви готові вчитися на практиці."}, "acc6_t": {"en": "You are curious, open to experimentation and ready to bring new approaches into your own practice.", "pl": "Masz w sobie ciekawość, otwartość na eksperymenty i gotowość, by wnosić nowe podejścia do własnej praktyki.", "bg": "Любопитни сте, отворени за експерименти и готови да внасяте нови подходи в собствената си практика.", "uk": "Ви допитливі, відкриті до експериментів і готові впроваджувати нові підходи у власну практику."}, "acc7_b": {"en": "You want to keep the learning alive beyond the course.", "pl": "Chcesz, by nauka trwała także po kursie.", "bg": "Искате ученето да продължи и след курса.", "uk": "Ви хочете, щоб навчання тривало й після курсу."}, "acc7_t": {"en": "You are interested in sharing your experience, supporting others and contributing to a wider community of practice.", "pl": "Chcesz dzielić się doświadczeniem, wspierać innych i współtworzyć szerszą wspólnotę praktyków.", "bg": "Искате да споделяте опита си, да подкрепяте другите и да допринасяте за по-широка общност на практиката.", "uk": "Ви хочете ділитися досвідом, підтримувати інших і долучатися до ширшої спільноти практиків."}, "acc_close": {"en": "You do not need to be an expert or have everything figured out. What matters is a genuine connection to a rural place, some experience of creating learning with others, an active commitment to your practice and a willingness to learn and create alongside others.", "pl": "Nie musisz być ekspertem ani mieć odpowiedzi na wszystko. Liczy się prawdziwa więź z miejscem na wsi, trochę doświadczenia we wspólnym uczeniu się z innymi, aktywne zaangażowanie we własną praktykę i gotowość, by uczyć się i tworzyć razem z innymi.", "bg": "Не е нужно да сте експерт или да имате отговор на всичко. Важни са истинската връзка с едно селско място, известен опит в създаването на учене заедно с други, активната отдаденост на практиката ви и готовността да учите и създавате заедно с другите.", "uk": "Не обов’язково бути експертом чи мати відповіді на все. Важливі справжній зв’язок із сільським місцем, певний досвід спільного навчання з іншими, активна відданість своїй практиці та готовність навчатися й творити разом з іншими."}, "cta_note": {"en": "Applications open in February 2027.", "pl": "Nabór rusza w lutym 2027.", "bg": "Кандидатстването започва през февруари 2027.", "uk": "Прийом заявок відкриється в лютому 2027 року."}, "alt_textile": {"en": "Students cutting and pinning fabric in a textile class at a Danish folk high school", "pl": "Uczestnicy kroją i przypinają tkaninę podczas zajęć z tkaniny w duńskim uniwersytecie ludowym", "bg": "Ученици режат и забождат плат в час по текстил в датско народно висше училище", "uk": "Учні кроять і приколюють тканину на занятті з текстилю в данській народній вищій школі"}, "people_h": {"en": "The people and organisations behind the course", "pl": "Ludzie i organizacje, które tworzą kurs", "bg": "Хората и организациите зад курса", "uk": "Люди й організації, що стоять за курсом"}, "people_intro": {"en": "Meet the people helping bring this learning journey to life. Many more hands are at work, and you will meet them as the course takes shape.", "pl": "Poznaj osoby, które pomagają powołać tę ścieżkę do życia. Pracuje nad nią znacznie więcej rąk, a w miarę jak kurs będzie nabierał kształtu, poznasz je.", "bg": "Запознайте се с хората, които помагат този обучителен път да оживее. По него работят още много ръце и ще ги срещнете, докато курсът се оформя.", "uk": "Знайомтеся з людьми, які допомагають втілити цей навчальний шлях. Над ним працює ще багато рук, і ви познайомитеся з ними, коли курс набуде форми."}, "people_note": {"en": "Bios are shortened from each person's own text, for them to confirm.", "pl": "Biogramy są skrótami tekstów napisanych przez każdą z osób, do ich zatwierdzenia.", "bg": "Биографиите са съкратени от текстовете на всеки човек и очакват неговото потвърждение.", "uk": "Біографії скорочено з текстів, які написали самі учасники; кожен має їх підтвердити."}, "org_eul": {"en": "Ecological Folk High School, Poland", "pl": "Ekologiczny Uniwersytet Ludowy, Polska", "bg": "Екологично народно висше училище, Полша", "uk": "Екологічна народна вища школа, Польща"}, "org_bot": {"en": "Botanica Life Foundation, Bulgaria", "pl": "Fundacja Botanica Life, Bułgaria", "bg": "Фондация „Ботаника Лайф“, България", "uk": "Фонд Botanica Life, Болгарія"}, "org_usn": {"en": "University of South-Eastern Norway", "pl": "Uniwersytet Południowo-Wschodniej Norwegii", "bg": "Университет на Югоизточна Норвегия", "uk": "Університет Південно-Східної Норвегії"}, "org_gf": {"en": "Grundtvigsk Forum, Denmark", "pl": "Grundtvigsk Forum, Dania", "bg": "Grundtvigsk Forum, Дания", "uk": "Grundtvigsk Forum, Данія"}, "org_sc": {"en": "Schola Campesina, Italy", "pl": "Schola Campesina, Włochy", "bg": "Schola Campesina, Италия", "uk": "Schola Campesina, Італія"}, "org_bwl": {"en": "Bioregional Weaving Labs, Netherlands", "pl": "Bioregional Weaving Labs, Holandia", "bg": "Bioregional Weaving Labs, Нидерландия", "uk": "Bioregional Weaving Labs, Нідерланди"}, "bio1": {"en": "Biologist and anthropologist. For 33 years she has farmed organically in Grzybów with her husband, where they founded the ZIARNO Association and the Ecological Folk High School. Since 2024 she has led a weaving process in the Middle Vistula River bioregion.", "pl": "Biolożka i antropolożka. Od 33 lat prowadzi z mężem gospodarstwo ekologiczne w Grzybowie, gdzie założyli Stowarzyszenie ZIARNO i Ekologiczny Uniwersytet Ludowy. Od 2024 roku prowadzi proces tkania w bioregionie doliny środkowej Wisły.", "bg": "Биоложка и антроположка. От 33 години със съпруга си води биологична ферма в Гжибув, където основават сдружение ZIARNO и Екологичното народно висше училище. От 2024 г. води процес на тъкане в биорегиона на Средна Висла.", "uk": "Біологиня й антропологиня. Уже 33 роки разом із чоловіком веде органічну ферму в Гжибові, де вони заснували Асоціацію ZIARNO та Екологічну народну вищу школу. З 2024 року веде процес ткацтва в біорегіоні Середньої Вісли."}, "bio2": {"en": "Coordinates the project for the partnership. His hope comes from working closely with people and organisations in the Middle Vistula Valley bioregion, with its heart in Grzybów.", "pl": "Koordynuje projekt w imieniu partnerstwa. Nadzieję czerpie z bliskiej współpracy z ludźmi i organizacjami w bioregionie doliny środkowej Wisły, którego sercem jest Grzybów.", "bg": "Координира проекта от името на партньорството. Надеждата му идва от тясното сътрудничество с хората и организациите в биорегиона на долината на Средна Висла, чието сърце е Гжибув.", "uk": "Координує проєкт від імені партнерства. Надію йому дає тісна співпраця з людьми й організаціями біорегіону долини Середньої Вісли, серцем якого є Гжибів."}, "bio3": {"en": "Founder and CEO of Botanica Life Foundation. A teacher by background, he helps young people and communities build resilience, regenerate land and help rural areas thrive.", "pl": "Założyciel i prezes Fundacji Botanica Life. Nauczyciel z wykształcenia; pomaga młodym ludziom i społecznościom budować odporność, odnawiać ziemię i wspierać rozkwit obszarów wiejskich.", "bg": "Основател и изпълнителен директор на Фондация „Ботаника Лайф“. Преподавател по образование, той помага на млади хора и общности да изграждат устойчивост, да възстановяват земята и да развиват селските райони.", "uk": "Засновник і генеральний директор фонду Botanica Life. Педагог за фахом, він допомагає молоді та громадам зміцнювати стійкість, відновлювати землю й розвивати сільські території."}, "bio4": {"en": "Taught at a folk high school for many years, from philosophy to acrobatics, and has written books and articles on how folk high school teachers work. Now leads teacher education for Norway's folk high schools.", "pl": "Przez wiele lat uczył w uniwersytecie ludowym, od filozofii po akrobatykę, i napisał książki oraz artykuły o pracy nauczycieli uniwersytetów ludowych. Dziś kieruje kształceniem nauczycieli norweskich uniwersytetów ludowych.", "bg": "Дълги години е преподавал в народно висше училище, от философия до акробатика, и е написал книги и статии за работата на преподавателите в тези училища. Днес ръководи обучението на преподаватели за норвежките народни висши училища.", "uk": "Багато років викладав у народній вищій школі, від філософії до акробатики, і написав книжки та статті про роботу викладачів народних вищих шкіл. Нині керує підготовкою викладачів для народних вищих шкіл Норвегії."}, "bio5": {"en": "Has led the Grundtvig Academy at Grundtvigsk Forum for more than ten years. Her focus in the project is Grundtvigian pedagogy and how it can strengthen democratic and agricultural resilience across Europe's regions.", "pl": "Od ponad dziesięciu lat kieruje Akademią Grundtviga w Grundtvigsk Forum. W projekcie zajmuje się pedagogiką Grundtviga i tym, jak może ona wzmacniać demokratyczną i rolniczą odporność regionów Europy.", "bg": "Повече от десет години ръководи Академията „Грундтвиг“ към Grundtvigsk Forum. В проекта се фокусира върху педагогиката на Грундтвиг и как тя може да укрепи демократичната и земеделската устойчивост на регионите в Европа.", "uk": "Понад десять років очолює Академію Грундтвіга при Grundtvigsk Forum. У проєкті зосереджується на педагогіці Грундтвіга і на тому, як вона може зміцнити демократичну та аграрну стійкість регіонів Європи."}, "bio6": {"en": "Coordinator of Schola Campesina. An agroecologist with more than 20 years of experience in international food and agriculture policy and rural development.", "pl": "Koordynator Schola Campesina. Agroekolog z ponad dwudziestoletnim doświadczeniem w międzynarodowej polityce żywnościowej i rolnej oraz w rozwoju obszarów wiejskich.", "bg": "Координатор на Schola Campesina. Агроеколог с над 20 години опит в международните политики за храните и земеделието и в развитието на селските райони.", "uk": "Координатор Schola Campesina. Агроеколог із понад двадцятирічним досвідом у міжнародній продовольчій і аграрній політиці та розвитку сільських територій."}, "bio7": {"en": "Interdisciplinary researcher and strategic designer working where people, place and the living world meet. She builds the learning resources and tools that help networks share knowledge and navigate change.", "pl": "Interdyscyplinarna badaczka i projektantka strategiczna, pracująca na styku ludzi, miejsc i świata przyrody. Tworzy materiały edukacyjne i narzędzia, które pomagają sieciom dzielić się wiedzą i radzić sobie ze zmianą.", "bg": "Интердисциплинарна изследователка и стратегически дизайнер, която работи там, където се срещат хората, мястото и живият свят. Създава учебни ресурси и инструменти, които помагат на мрежите да споделят знания и да се справят с промяната.", "uk": "Міждисциплінарна дослідниця та стратегічна дизайнерка, яка працює на перетині людей, місця й живого світу. Створює навчальні ресурси та інструменти, що допомагають мережам ділитися знаннями й долати зміни."}, "bio8": {"en": "Facilitator and project coordinator at Schola Campesina, which fosters knowledge exchange between food producers' organisations, researchers and activists.", "pl": "Facylitatorka i koordynatorka projektów w Schola Campesina, która wspiera wymianę wiedzy między organizacjami producentów żywności, naukowcami i aktywistami.", "bg": "Фасилитатор и координатор на проекти в Schola Campesina, която насърчава обмена на знания между организации на производители на храни, изследователи и активисти.", "uk": "Фасилітаторка й координаторка проєктів у Schola Campesina, що сприяє обміну знаннями між організаціями виробників продовольства, науковцями та активістами."}, "prev": {"en": "Previous people", "pl": "Poprzednie osoby", "bg": "Предишни хора", "uk": "Попередні"}, "next": {"en": "More people", "pl": "Kolejne osoby", "bg": "Още хора", "uk": "Далі"}, "strip_note": {"en": "<b>Placeholder images.</b> These photos come from folk high schools and projects elsewhere and are used for this draft only. They will be replaced with photos from the partners before launch.", "pl": "<b>Zdjęcia tymczasowe.</b> Pochodzą z uniwersytetów ludowych i projektów z innych miejsc i są używane tylko w tej wersji roboczej. Przed uruchomieniem strony zastąpią je zdjęcia partnerów.", "bg": "<b>Временни снимки.</b> Тези снимки са от народни висши училища и проекти другаде и се използват само за тази работна версия. Преди старта ще бъдат заменени със снимки от партньорите.", "uk": "<b>Тимчасові фото.</b> Ці світлини взято з народних вищих шкіл і проєктів в інших місцях, і вони використовуються лише в цій робочій версії. Перед запуском їх замінять фото від партнерів."}, "alt_s1": {"en": "A group sitting in a circle in a woodland clearing, carving wood around a fire pit", "pl": "Grupa siedząca w kręgu na leśnej polanie i rzeźbiąca w drewnie wokół paleniska", "bg": "Група, седнала в кръг на горска поляна, дялка дърво около огнище", "uk": "Група сидить колом на лісовій галявині й вирізає з дерева біля вогнища"}, "alt_s2": {"en": "Folk high school students on a lawn by a lake, some doing yoga, some talking in the sun", "pl": "Uczniowie uniwersytetu ludowego na trawniku nad jeziorem; jedni ćwiczą jogę, inni rozmawiają w słońcu", "bg": "Ученици от народно висше училище на поляна край езеро, едни правят йога, други разговарят на слънце", "uk": "Учні народної вищої школи на галявині біля озера: одні займаються йогою, інші розмовляють на сонці"}, "alt_s3": {"en": "Four young people crouching in a field of young greens, smiling", "pl": "Czworo uśmiechniętych młodych ludzi kucających na polu młodych roślin", "bg": "Четирима усмихнати млади хора, клекнали в поле с млади растения", "uk": "Четверо усміхнених молодих людей присіли в полі з молодою зеленню"}, "tl_h": {"en": "The next three years", "pl": "Najbliższe trzy lata", "bg": "Следващите три години", "uk": "Наступні три роки"}, "tl1_w": {"en": "2026 to early 2027", "pl": "od 2026 do początku 2027", "bg": "от 2026 до началото на 2027", "uk": "з 2026 до початку 2027"}, "tl1_h": {"en": "Writing", "pl": "Piszemy", "bg": "Пишем", "uk": "Пишемо"}, "tl1_t": {"en": "We write the course, partner by partner, module by module.", "pl": "Tworzymy kurs, partner po partnerze, moduł po module.", "bg": "Пишем курса, партньор по партньор, модул по модул.", "uk": "Ми створюємо курс, партнер за партнером, модуль за модулем."}, "tl2_w": {"en": "2027 to early 2028", "pl": "od 2027 do początku 2028", "bg": "от 2027 до началото на 2028", "uk": "з 2027 до початку 2028"}, "tl2_h": {"en": "Learning", "pl": "Uczymy się", "bg": "Учим", "uk": "Навчаємося"}, "tl2_t": {"en": "You take it with us: a week in Poland, most of a year online, a few days in Denmark.", "pl": "Przechodzisz go razem z nami: tydzień w Polsce, większość roku online, kilka dni w Danii.", "bg": "Преминавате го заедно с нас: една седмица в Полша, по-голямата част от годината онлайн, няколко дни в Дания.", "uk": "Ви проходите його разом із нами: тиждень у Польщі, більшу частину року онлайн, кілька днів у Данії."}, "tl3_w": {"en": "2028 to 2029", "pl": "od 2028 do 2029", "bg": "от 2028 до 2029", "uk": "з 2028 до 2029"}, "tl3_h": {"en": "Trying", "pl": "Próbujemy", "bg": "Изпробваме", "uk": "Випробовуємо"}, "tl3_t": {"en": "Young adults in Poland and Bulgaria join five short courses, shaped by what you designed.", "pl": "Młodzi dorośli w Polsce i Bułgarii biorą udział w pięciu krótkich kursach, opartych na tym, co zaprojektujesz.", "bg": "Млади хора в Полша и България участват в пет кратки курса, изградени върху това, което сте създали.", "uk": "Молоді люди в Польщі та Болгарії беруть участь у п’яти коротких курсах, створених на основі того, що ви розробили."}, "tl4_w": {"en": "2029", "pl": "2029", "bg": "2029", "uk": "2029"}, "tl4_h": {"en": "Passing on", "pl": "Przekazujemy dalej", "bg": "Предаваме нататък", "uk": "Передаємо далі"}, "tl4_t": {"en": "A free guide in four languages, so others can make the course their own.", "pl": "Bezpłatny przewodnik w czterech językach, aby inni mogli stworzyć własną wersję kursu.", "bg": "Безплатно ръководство на четири езика, за да могат и други да направят курса свой.", "uk": "Безкоштовний посібник чотирма мовами, щоб інші могли зробити курс своїм."}, "emblem": {"en": "Co-funded by the European Union", "pl": "Współfinansowane przez Unię Europejską", "bg": "Съфинансирано от Европейския съюз", "uk": "Співфінансовано Європейським Союзом"}, "eu": {"en": "Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the Foundation for the Development of the Education System (FRSE). Neither the European Union nor the granting authority can be held responsible for them. Project number to confirm.", "pl": "Współfinansowane przez Unię Europejską. Wyrażone poglądy i opinie są jedynie opiniami autora lub autorów i niekoniecznie odzwierciedlają poglądy i opinie Unii Europejskiej lub Fundacji Rozwoju Systemu Edukacji (FRSE). Unia Europejska ani podmiot udzielający wsparcia nie ponoszą za nie odpowiedzialności. Numer projektu do potwierdzenia.", "bg": "Съфинансирано от Европейския съюз. Изразените възгледи и мнения обаче принадлежат изцяло на автора(ите) и не отразяват непременно възгледите и мненията на Европейския съюз или на Фондацията за развитие на образователната система (FRSE). Нито Европейският съюз, нито предоставящият безвъзмездните средства орган могат да носят отговорност за тях. Номерът на проекта предстои да бъде потвърден.", "uk": "Співфінансовано Європейським Союзом. Висловлені погляди й думки належать лише автору (авторам) і не обов’язково відображають погляди й думки Європейського Союзу чи Фонду розвитку системи освіти (FRSE). Ні Європейський Союз, ні орган, що надає грант, не несуть за них відповідальності. Номер проєкту буде підтверджено."}, "licence": {"en": "Course materials are shared under a Creative Commons licence (CC BY 4.0) [to confirm].", "pl": "Materiały kursu udostępniamy na licencji Creative Commons (CC BY 4.0) [do potwierdzenia].", "bg": "Материалите от курса се споделят под лиценз Creative Commons (CC BY 4.0) [за потвърждение].", "uk": "Матеріали курсу поширюються за ліцензією Creative Commons (CC BY 4.0) [потребує підтвердження]."}, "privacy_link": {"en": "Privacy statement", "pl": "Polityka prywatności", "bg": "Декларация за поверителност", "uk": "Політика конфіденційності"}, "bwl_footer": {"en": "The rest of the Bioregional Weaving Labs footer follows here.", "pl": "Tu dalej następuje stopka strony Bioregional Weaving Labs.", "bg": "Тук следва останалата част от долната част на сайта на Bioregional Weaving Labs.", "uk": "Далі йде решта нижньої частини сайту Bioregional Weaving Labs."}, "seo_title": {"en": "Changemakers for Resilient Communities: a course for rural educators | RAP", "pl": "Changemakers for Resilient Communities: kurs dla edukatorów z obszarów wiejskich | RAP", "bg": "Changemakers for Resilient Communities: курс за преподаватели в селските райони | RAP", "uk": "Changemakers for Resilient Communities: курс для освітян із сільських громад | RAP"}, "seo_meta": {"en": "A course for educators who help people learn in rural Europe, drawing on folk high schools, agroecology and bioregional weaving. From spring 2027.", "pl": "Kurs dla edukatorów, którzy pomagają ludziom uczyć się na wsi w Europie, czerpiący z tradycji uniwersytetów ludowych, agroekologii i tkania bioregionalnego. Od wiosny 2027.", "bg": "Курс за преподаватели, които помагат на хората да учат в селските райони на Европа, черпейки от народните висши училища, агроекологията и биорегионалното тъкане. От пролетта на 2027.", "uk": "Курс для освітян, які допомагають людям навчатися в сільських громадах Європи, на основі традицій народних вищих шкіл, агроекології та біорегіонального ткацтва. З весни 2027 року."}, "seo_share": {"en": "The light is in the field. A course for people who help others learn in rural places.", "pl": "Światło jest w polu. Kurs dla osób, które pomagają innym uczyć się na wsi.", "bg": "Светлината е в полето. Курс за хората, които помагат на другите да учат в селските райони.", "uk": "Світло в полі. Курс для тих, хто допомагає іншим навчатися в сільській місцевості."}};
+let LANG='en';try{const h=location.hash.replace('#','');if(['en','pl','bg','uk'].includes(h))LANG=h;else{const sv=localStorage.getItem('rap-lang');if(['en','pl','bg','uk'].includes(sv))LANG=sv}}catch(e){}
+const t=k=>(I18N[k]&&I18N[k][LANG])||(I18N[k]&&I18N[k].en)||'';
+</script>
+<script>
+{
+const panels=new Proxy({},{get:(o,k)=>[t(k+'_t'),t(k+'_x'),t('lab_'+k)]});
+
+const tabs=[...document.querySelectorAll('.ap [role=tab]')];
+const pick=b=>{tabs.forEach(t=>t.setAttribute('aria-selected',t===b));const [h,t]=panels[b.dataset.k];document.getElementById('p-h').textContent=h;document.getElementById('p-t').textContent=t;document.getElementById('p-s').textContent=panels[b.dataset.k][2]||'';document.getElementById('panel').setAttribute('aria-labelledby',b.id);document.getElementById('wheel').dataset.sel=b.dataset.k};
+document.querySelectorAll('#wheel .seg').forEach(g=>g.addEventListener('click',()=>pick(tabs.find(t=>t.dataset.k===g.dataset.k))));
+window.__repick=()=>{const b=tabs.find(x=>x.getAttribute('aria-selected')==='true')||tabs[0];pick(b)};
+tabs.forEach((b,i)=>{b.addEventListener('click',()=>pick(b));b.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:2))%3];n.focus();pick(n)}})});
+
+const people=[["Ewa Smuk-Stratenwerth","org_eul","bio1","ewa"],["Andrzej Grupa","org_eul","bio2","andrzej"],["Apostol Apostolov","org_bot","bio3","apostol"],["Johan Lövgren","org_usn","bio4","johan"],["Ingrid Ank","org_gf","bio5","ingrid"],["Andrea Ferrante","org_sc","bio6","andrea"],["Caroline Ledant","org_sc","bio8","caroline"],["Nirmitaa Mohan","org_bwl","bio7","nirmitaa"]];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const face='<svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="30" cy="22" r="11"/><path d="M8 56c2-12 11-18 22-18s20 6 22 18"/></svg>';
+window.__people=()=>{document.getElementById('people').innerHTML=people.map(([n,o,b,ph])=>`<article class="person"><figure class="pp"><img src="img/p-${ph}.jpg" alt="" loading="lazy" width="800" height="1000"><figcaption><h3>${esc(n)}</h3><span class="org">${esc(t(o))}</span></figcaption></figure><p>${esc(t(b))}</p></article>`).join('');};window.__people();
+(()=>{const g=document.getElementById('people'),pv=document.getElementById('pprev'),nx=document.getElementById('pnext');
+const step=()=>{const c=g.querySelector('.person');return c?c.getBoundingClientRect().width+parseFloat(getComputedStyle(g).columnGap||24):300};
+const upd=()=>{pv.disabled=g.scrollLeft<4;nx.disabled=g.scrollLeft+g.clientWidth>=g.scrollWidth-4};
+pv.onclick=()=>g.scrollBy({left:-step()});nx.onclick=()=>g.scrollBy({left:step()});
+g.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);addEventListener('load',upd);requestAnimationFrame(upd);upd();})();
+
+pick(tabs[0]);
+const root=document.documentElement,lb=[...document.querySelectorAll('.looks button')];
+const setLook=l=>{root.dataset.look=l;lb.forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));document.querySelectorAll('.draw').forEach(p=>{p.style.animation='none';void p.getBoundingClientRect();p.style.animation=''});try{localStorage.setItem('rap-look',l)}catch(e){}};
+lb.forEach(b=>b.addEventListener('click',()=>{setLook(b.dataset.l);history.replaceState(null,'','#look-'+b.dataset.l)}));
+const fromHash=()=>{const m=location.hash.match(/^#look-(a|b|c)$/);if(m)setLook(m[1])};
+let saved=null;try{saved=localStorage.getItem('rap-look')}catch(e){}
+if(/^#look-(a|b|c)$/.test(location.hash))fromHash();
+addEventListener('hashchange',fromHash);
+
+}
+</script>
+<style id="people-strip">
+/* Who you will be learning with: full-width strip that scrolls sideways */
+.people{overflow:hidden}
+.people .head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px}
+.pnav{display:flex;gap:8px}
+.pnav button{width:48px;height:48px;display:grid;place-items:center;background:transparent;color:var(--ink);border:1.5px solid var(--ink);border-radius:0;cursor:pointer;font:600 20px var(--text)}
+.pnav button:hover:not(:disabled){background:var(--ink);color:var(--bg)}
+.pnav button:disabled{opacity:.3;cursor:default}
+.people .grid{display:flex;gap:clamp(16px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;--gut:max(max(5vw,16px),(100vw - 1180px)/2);margin:28px calc(50% - 50vw) 0;padding:0 var(--gut) 18px;scroll-padding-inline:var(--gut);scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--ink) 35%,transparent) transparent}
+.people .grid:focus-visible{outline:3px solid var(--line);outline-offset:4px}
+.person{flex:0 0 clamp(250px,24vw,310px);scroll-snap-align:start;background:transparent!important;border:0!important;border-radius:0!important;display:block}
+.pp{position:relative;margin:0;aspect-ratio:4/5;overflow:hidden}
+.pp .ph{position:absolute;inset:0;aspect-ratio:auto;padding:0 0 25%}
+.pp .ph svg{width:42%;height:auto;opacity:.5}
+.pp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pp figcaption{position:absolute;left:0;right:0;bottom:0;background:rgba(28,36,48,.84);color:#faf6ee;padding:12px 16px 14px;display:flex;flex-direction:column;gap:2px}
+.pp h3{font-size:19px;color:#faf6ee;margin:0}
+.pp .org{font-size:13px;font-weight:500;color:#d8d1c4}
+.person p{font-size:15px;margin:14px 0 0;max-width:none}
+@media (prefers-reduced-motion:reduce){.people .grid{scroll-behavior:auto}}
+</style>
+<style id="flat-c">
+/* Look C: flat, printed-notebook finish. No boxes, rounded corners or shadows; structure comes from rules, colour and space. */
+:root[data-look=c]{--rad:0px;--fhs:#E8B53A;--agr:#2E5E3F;--bio:#3B6FB6;--rule:color-mix(in srgb,var(--ink) 22%,transparent)}
+:root[data-look=c] .bubble,:root[data-look=c] .bubble b{border-radius:0}
+:root[data-look=c] .lang span{border-radius:0}
+/* tabs: a row of labels on one hairline; each carries its idea colour */
+:root[data-look=c] .ap .tabs{gap:0;border-bottom:1px solid var(--rule);margin-bottom:28px}
+:root[data-look=c] .ap button{background:transparent;border:0;border-radius:0;box-shadow:none;padding:16px 4px 14px;align-items:flex-start;text-align:left;color:var(--soft);font-weight:500;position:relative}
+:root[data-look=c] .ap button::before{content:"";position:absolute;left:0;right:12px;top:0;height:5px;background:var(--c);opacity:.35}
+:root[data-look=c] .ap button[aria-selected=true]{color:var(--ink);font-weight:700}
+:root[data-look=c] .ap button[aria-selected=true]::before{opacity:1}
+:root[data-look=c] .ap button:hover::before{opacity:.7}
+:root[data-look=c] #t-fhs{--c:var(--fhs)} :root[data-look=c] #t-agr{--c:var(--agr)} :root[data-look=c] #t-bio{--c:var(--bio)}
+/* panel: no card, sits straight on the band */
+:root[data-look=c] .ap .panel{background:transparent;border-radius:0;padding:0}
+:root[data-look=c] .pimg{margin-bottom:20px}
+:root[data-look=c] .ap .meet{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:20px;margin-top:8px}
+:root[data-look=c] .ap .meet h3{font-size:13px;font-family:var(--text);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-bottom:8px}
+:root[data-look=c] .ap .meet p{font-family:var(--disp);font-size:clamp(18px,1.8vw,21px);line-height:1.4}
+/* facts: separated by thin vertical rules, no bars */
+:root[data-look=c] .facts{gap:0}
+:root[data-look=c] .facts li{border-top:0;border-left:1px solid var(--rule);padding:4px 18px;background:transparent}
+:root[data-look=c] .facts li:first-child{border-left:0;padding-left:0}
+@media(max-width:460px){:root[data-look=c] .facts li{border-left:0;border-top:1px solid var(--rule);padding:14px 0}:root[data-look=c] .facts li:first-child{border-top:0}}
+/* people: portrait and words on the page, no card */
+:root[data-look=c] .person{background:transparent;border-radius:0}
+:root[data-look=c] .person div.t{padding:14px 0 0}
+:root[data-look=c] .people .grid{gap:36px 24px}
+/* form fields: square, with a clear outline */
+:root[data-look=c] input,:root[data-look=c] select{border-radius:0;background:var(--bg)}
+:root[data-look=c] .facts b{font-size:clamp(24px,2.5vw,34px);white-space:nowrap}
+.strip{width:min(1180px,100% - 2*max(5vw,16px));margin-inline:auto;padding:0;box-sizing:border-box}
+</style>
+<style id="v2-c">
+/* recurring cranes as a quiet section mark */
+.cranes{display:none}
+:root[data-look=c] .cranes{display:block;position:absolute;top:clamp(28px,4vw,60px);right:max(5vw,16px);width:clamp(80px,9vw,120px);height:auto;color:var(--ink);opacity:.8}
+:root[data-look=c] #approach,:root[data-look=c] #timeline{position:relative}
+/* timeline as the river, with four houses on its bank */
+:root[data-look=c] .steps::before{display:none}
+:root[data-look=c] .steps .river{position:absolute;left:0;right:0;top:20px;width:100%;height:28px}
+:root[data-look=c] .steps li{padding-top:62px}
+:root[data-look=c] .steps li::before{width:30px;height:28px;top:0;border:0;border-radius:0;background:var(--ink);clip-path:polygon(50% 0,100% 42%,100% 100%,0 100%,0 42%);z-index:1}
+:root[data-look=c] .steps li:first-child::before{background:#d9472b}
+@media(max-width:760px){:root[data-look=c] .steps .river{display:none}:root[data-look=c] .steps::before{display:block;width:6px;left:12px;background:#3b6fb6}:root[data-look=c] .steps li{padding-top:0}:root[data-look=c] .steps li::before{left:-36px;top:2px}}
+/* landscape that grows into the closing band */
+.land{display:none}
+:root[data-look=c] .land{display:block;line-height:0;margin-top:clamp(12px,3vw,40px)}
+:root[data-look=c] .land svg{display:block;width:100%;height:clamp(90px,12vw,170px)}
+/* closing band in dark leaf green */
+:root[data-look=c] .closing{background:#173826;color:#faf6ee}
+:root[data-look=c] .closing h2,:root[data-look=c] .closing label{color:#faf6ee}
+:root[data-look=c] .closing p{color:#e6e0d3}
+:root[data-look=c] .closing input:not([type=checkbox]){background:#faf6ee;border-color:#faf6ee;color:#1c2430}
+:root[data-look=c] .closing input[type=checkbox]{accent-color:#e8b53a}
+:root[data-look=c] .closing :focus-visible{outline-color:#e8b53a}
+:root[data-look=c] .closing .btn{background:#e8b53a;color:#1c2430}
+:root[data-look=c] footer{border-top:0}
+</style>
+<style id="label-eq">
+.pp figcaption{justify-content:flex-start}
+</style>
+<script>
+(()=>{const eq=()=>{const c=[...document.querySelectorAll('.pp figcaption')];c.forEach(x=>x.style.minHeight='');const h=Math.max(...c.map(x=>x.offsetHeight));c.forEach(x=>x.style.minHeight=h+'px')};
+eq();addEventListener('load',eq);addEventListener('resize',eq);document.fonts&&document.fonts.ready.then(eq);document.addEventListener('click',e=>{if(e.target.closest('.looks'))setTimeout(eq,50)});})();
+</script>
+<style id="v3">
+/* people: rows on larger screens, sideways strip on phones */
+@media(min-width:761px){
+.people .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;margin:28px 0 0;padding:0;scroll-snap-type:none}
+.pnav{display:none}
+}
+/* closing: register first, resources as one quiet line */
+.closing .res{margin-top:28px;padding-top:16px;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent);font-size:15px}
+.closing .privacy{grid-column:1/-1;font-size:14px;margin:0}
+.closing .privacy a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+/* footer */
+footer{display:block}
+footer .fund{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+footer .logos{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0;padding:18px 0;border-block:1px solid color-mix(in srgb,var(--ink) 14%,transparent);list-style:none}
+footer .logos li{display:flex;align-items:center;justify-content:center;text-align:center;min-width:150px;height:46px;padding:0 10px;border:1px dashed color-mix(in srgb,var(--ink) 35%,transparent);font-size:12px}
+footer .legal{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0}
+footer .legal a{color:inherit}
+@media(min-width:761px){:root[data-look=c] .apgrid{align-items:start}:root[data-look=c] .apgrid>:first-child{position:sticky;top:90px}:root[data-look=c] #p-t{min-height:8em}}
+</style>
+<style id="team-copy">
+.hero h1.long{font-size:clamp(28px,3.4vw,44px);line-height:1.12}
+.why .why-text p{font-size:16px}
+.why .lede{font-size:clamp(18px,1.7vw,21px)}
+
+.psub{font-style:italic;color:var(--soft);margin:-4px 0 10px;font-size:15px}
+.facts .when{display:block;margin-top:6px;font-size:13px;font-weight:600;color:var(--soft)}
+.fnote{font-size:14px;color:var(--soft);margin:16px 0 0}
+details.fit{margin:22px 0 4px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+details.fit summary{cursor:pointer;list-style:none;padding:16px 0;font-family:var(--disp);font-weight:700;font-size:20px;display:flex;justify-content:space-between;align-items:center}
+details.fit summary::-webkit-details-marker{display:none}
+details.fit summary::after{content:"+";font-family:var(--text);font-size:24px;font-weight:400}
+details.fit[open] summary::after{content:"–"}
+details.fit ul{margin:0 0 14px;padding-left:20px;display:flex;flex-direction:column;gap:10px;font-size:15px}
+details.fit p{font-size:15px;margin:0 0 18px}
+@media(min-width:701px){.hero .scene{height:clamp(420px,46vw,620px)}.hero .copy{max-width:min(600px,46%)}}
+.why{align-items:start}
+@media(min-width:761px){.why-img{position:sticky;top:0}}
+.course .wrap{align-items:start}
+</style>
+<script>
+(()=>{
+const apply=()=>{
+document.documentElement.lang=LANG;
+document.querySelectorAll('[data-i18n]').forEach(el=>{el.innerHTML=t(el.dataset.i18n)});
+document.querySelectorAll('[data-i18n-alt]').forEach(el=>{el.alt=t(el.dataset.i18nAlt)});
+document.querySelectorAll('[data-i18n-aria]').forEach(el=>{el.setAttribute('aria-label',t(el.dataset.i18nAria))});
+document.title=t('seo_title');const md=document.querySelector('meta[name=description]');if(md)md.content=t('seo_meta');
+document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===LANG));
+if(window.__repick)window.__repick();if(window.__people)window.__people();
+fitWheel();dispatchEvent(new Event('resize'));
+};
+const fitWheel=()=>{document.querySelectorAll('#wheel textPath').forEach(tp=>{const tx=tp.parentNode;tx.style.fontSize='';const p=document.querySelector(tp.getAttribute('href'));if(!p||!tx.getComputedTextLength)return;const max=p.getTotalLength()*0.9;const w=tx.getComputedTextLength();if(w>max){const fs=parseFloat(getComputedStyle(tx).fontSize);tx.style.fontSize=(fs*max/w).toFixed(1)+'px'}})};
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{LANG=b.dataset.lang;try{localStorage.setItem('rap-lang',LANG)}catch(e){}history.replaceState(null,'','#'+LANG);apply()}));
+const g=document.getElementById('people'),pv=document.getElementById('pprev'),nx=document.getElementById('pnext');
+const frame=()=>g.clientWidth+parseFloat(getComputedStyle(g).columnGap||24);
+pv.onclick=()=>g.scrollBy({left:-frame()});nx.onclick=()=>g.scrollBy({left:frame()});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitWheel);
+apply();
+})();
+</script>
+<style id="multi">
+.lang button{font:inherit;font-size:13px;padding:4px 8px;background:transparent;color:inherit;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);border-radius:0;cursor:pointer;min-width:36px;min-height:32px}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.mark span{font-size:15px;line-height:1.15;max-width:230px}
+.hero h1.long{font-size:clamp(28px,3.4vw,46px);line-height:1.12}
+.why-img h2{font-size:clamp(22px,2.4vw,32px);max-width:80%}
+.why .lede{font-family:var(--text);font-size:clamp(17px,1.5vw,19px);line-height:1.55}
+/* people: a carousel with four people per frame on larger screens */
+@media(min-width:761px){
+.people .grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;margin:28px 0 0;padding:0 0 18px;scroll-padding-inline:0;gap:24px}
+.person{flex:0 0 calc((100% - 72px)/4)}
+.pnav{display:flex}
+}
+@media (prefers-reduced-motion:reduce){.people .grid{scroll-behavior:auto}}
+</style>
+<style id="v3">
+/* Palette taken from the field illustration */
+:root{color-scheme:light}
+:root[data-look=c]{--bg:#F7F5EE;--ink:#25303B;--soft:#56606A;--acc:#2C4390;--on-acc:#ffffff;--line:#3C6CA5;--band:#EFEBDC;--card:#ffffff;--fhs:#E0C27C;--agr:#798C3B;--bio:#2C4390}
+.wl{fill:#394C5E}
+/* hero: the illustration, text in the open sky */
+.hero{background:#F7F5EE}
+.hero .hero-img{display:block;width:100%;height:min(70.7vw,780px);object-fit:contain;object-position:right bottom}
+@media(min-width:701px){.hero .copy{max-width:min(620px,48%)}}
+@media(max-width:700px){.hero .hero-img{height:auto}}
+.bubble{background:#F7F5EE;border-color:#25303B}
+.bubble b{background:#2C4390;color:#fff}
+.hero .copy .bubble{position:static;display:inline-flex;flex-wrap:wrap;margin:22px 0 0;transform:none}
+/* birds as the recurring mark */
+:root[data-look=c] .cranes{width:clamp(160px,22vw,320px);opacity:1;top:clamp(20px,3vw,44px)}
+/* timeline houses in slate, the current one in sun ochre */
+:root[data-look=c] .steps li::before{background:#394C5E}
+:root[data-look=c] .steps li:first-child::before{background:#E0C27C}
+@media(max-width:760px){:root[data-look=c] .steps::before{background:#2C4390}}
+/* panels: text only */
+:root[data-look=c] .ap .panel{min-height:0}
+:root[data-look=c] #p-t{min-height:9em}
+/* people above the footer, on the paper colour, with the field strip leading in */
+.field-strip{background:#F7F5EE;line-height:0;padding-top:clamp(24px,4vw,56px)}
+.field-strip img{display:block;width:min(1180px,100% - 2*max(5vw,16px));margin:0 auto;height:auto}
+.people{background:#EFEBDC}
+.pp img{filter:saturate(.92)}
+/* footer */
+footer .fund{align-items:flex-start}
+.eu-logo{width:120px;height:auto;flex:none;background:#fff;padding:6px}
+footer .logos{align-items:center;gap:16px 28px}
+footer .logos li{border:0;min-width:0;height:auto;padding:0}
+footer .logos img{display:block;width:auto;mix-blend-mode:multiply}
+footer .logos li.txt{display:block;border:1px dashed color-mix(in srgb,var(--ink) 35%,transparent);padding:8px 12px;font-size:12px;line-height:1.3;text-align:center}
+footer .logos small{color:var(--soft)}
+</style>
+</body>
+</html>

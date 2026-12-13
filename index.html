@@ -61,6 +61,14 @@ img,svg{max-width:100%}
 .hero .copy{position:relative;z-index:2;max-width:min(600px,44%);padding:clamp(32px,5vw,72px) 0 0 max(5vw,16px)}
 .hero .hero-art{position:absolute;inset:0;width:100%;height:100%;z-index:1;display:block}
 .photo-strip,.strip{gap:6px}
+body .logos{justify-content:center}
+.course .course-h{grid-column:1/-1;margin-bottom:0}
+@media (min-width:761px){
+ body .why{align-items:stretch}
+ body .why .why-img{position:relative;top:auto;aspect-ratio:auto;align-self:stretch;min-height:460px}
+ html:root[data-look=c] body .apgrid>:first-child{position:static}
+ body .apgrid{align-items:center}
+}
 @media (max-width:760px){
  .hero{min-height:0}
  .hero .copy{max-width:none;padding:28px 16px 0}
@@ -373,9 +381,9 @@ nav a:hover{text-decoration:underline;text-decoration-color:var(--acc);text-deco
 @media(max-width:460px){.facts{grid-template-columns:1fr}}
 </style>
 <section class="band course" id="course"><div class="wrap">
+<h2 class="course-h" data-i18n="course_h">For people who help others learn</h2>
 <div>
-<h2 data-i18n="course_h">For people who help others learn</h2>
-<img class="photo" src="img/photo-eul-class.jpg" data-i18n-alt="alt_textile" alt="Students around a table at the Ecological Folk High School in Grzybów, sorting illustrated cards over a world map." width="1400" height="1400" style="aspect-ratio:4/3;margin:18px 0 6px"><p style="margin-top:14px" data-i18n="course_p">Perhaps you teach adults, lead a folk high school class, work with young people or bring neighbours to the same table. If you do this in a rural place, we wrote this course with you in mind. It is taught in English.</p>
+<img class="photo" src="img/photo-eul-class.jpg" data-i18n-alt="alt_textile" alt="Students around a table at the Ecological Folk High School in Grzybów, sorting illustrated cards over a world map." width="1400" height="1400" style="aspect-ratio:4/3;margin:0 0 6px"><p style="margin-top:14px" data-i18n="course_p">Perhaps you teach adults, lead a folk high school class, work with young people or bring neighbours to the same table. If you do this in a rural place, we wrote this course with you in mind. It is taught in English.</p>
 </div>
 <div>
 <ul class="facts"><li><b data-i18n="f1_n">5 days</b><span data-i18n="f1_t">hosted at an ecological folk high school in Grzybów, Poland</span><span class="when" data-i18n="f1_w">April 2027</span></li><li><b data-i18n="f2_n">8 modules</b><span data-i18n="f2_t">online, twice a month</span><span class="when" data-i18n="f2_w">May 2027 to January 2028</span></li><li><b data-i18n="f3_n">4 days</b><span data-i18n="f3_t">at a folk high school in Denmark, to close</span><span class="when" data-i18n="f3_w">February 2028</span></li></ul>

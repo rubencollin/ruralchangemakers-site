@@ -10,4 +10,4 @@ Static site, no build step. Cloudflare Pages publishes the repository root on ev
 - `_headers`: Cloudflare Pages settings
 - `404.html`, `robots.txt`, `sitemap.xml`, favicons
 
-Search engines: blocked for now (noindex in index.html, robots.txt and _headers).
+Search engines: allowed.
